@@ -1,0 +1,24 @@
+{
+  "notes": "Starting settings informed by reviewed frames of the person's nested-town reference DfuHiEztGQz. Engineering choices, not fitted measurements or a claim of an identical render. Use a colorful daylight environment; explicit story look/caption choices take priority.",
+  "source": {
+    "url": "https://www.instagram.com/reel/DfuHiEztGQz/",
+    "reviewedAt": "2026-12-03",
+    "evidence": "Browser frames at 2, 14, 45, and 85 seconds; video metadata 1080x1920, approximately 121.30 seconds.",
+    "confidence": "reviewed frames; approximate settings"
+  },
+  "look": {
+    "time": "noon",
+    "saturation": 1.18,
+    "contrast": 1.08,
+    "warmth": 0.1,
+    "brightness": 1.04,
+    "bloom": 0.65,
+    "ambient": 1.1,
+    "bounce": 1.2,
+    "sun": 1.05,
+    "blur": 0.65
+  },
+  "camera": { "lens": 1, "shake": 0, "push": 0.65, "low": 0.2 },
+  "acting": { "energy": 1.05, "idle": 0.45, "often": 0.7 },
+  "caption": { "style": "low", "words": 1, "color": "#ffe928", "keyColors": ["#ffe928"], "keyCase": "lower", "y": 0.68 }
+}

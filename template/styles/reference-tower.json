@@ -1,0 +1,24 @@
+{
+  "notes": "Starting grade informed by reviewed frames of the person's tower reference DemLbftvhtU. Build the dark enclosure, readable faces, and visible practical lights in the shot plan; grading alone cannot create them. Engineering choices, not fitted measurements. Explicit story choices take priority.",
+  "source": {
+    "url": "https://www.instagram.com/reel/DemLbftvhtU/",
+    "reviewedAt": "2026-12-03",
+    "evidence": "Browser frames at 2, 14, 45, and 85 seconds; video metadata 1080x1920, approximately 147.57 seconds.",
+    "confidence": "reviewed frames; approximate settings"
+  },
+  "look": {
+    "time": "noon",
+    "saturation": 0.95,
+    "contrast": 1.14,
+    "warmth": 0.2,
+    "brightness": 1.02,
+    "bloom": 0.7,
+    "ambient": 0.9,
+    "bounce": 1.1,
+    "sun": 1,
+    "blur": 0.9
+  },
+  "camera": { "lens": 1.05, "shake": 0, "push": 0.45, "low": 0.35 },
+  "acting": { "energy": 0.95, "idle": 0.35, "often": 0.5 },
+  "caption": { "style": "low", "words": 1, "keyColors": ["#ffffff"], "keyCase": "lower", "y": 0.68 }
+}

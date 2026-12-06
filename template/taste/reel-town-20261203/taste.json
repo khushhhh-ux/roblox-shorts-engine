@@ -1,0 +1,27 @@
+{
+ "pace": {
+  "shot": 2.13
+ },
+ "look": {
+  "brightness": 1.1,
+  "saturation": 1.22,
+  "contrast": 1.06,
+  "warmth": 1
+ },
+ "sound": {
+  "sfx": -0.1
+ },
+ "source": {
+  "videos": [
+   "DfuHiEztGQz.mp4"
+  ],
+  "seconds": 121.3,
+  "cuts": 56,
+  "measured": {
+   "Y": 123.67,
+   "SAT": 29.72,
+   "spread": 122.42,
+   "lufs": -14.2
+  }
+ }
+}

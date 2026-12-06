@@ -1,0 +1,16 @@
+{
+  "look": {
+    "grade": "clean-daylight",
+    "time": "noon",
+    "saturation": 1.04,
+    "contrast": 1.03,
+    "warmth": 0,
+    "brightness": 1,
+    "bloom": 0.4,
+    "ambient": 1,
+    "bounce": 1,
+    "sun": 1,
+    "blur": 0.8
+  },
+  "notes": "Neutral white-balance starting point for clear, colorful daylight towns. Choose palette and lighting first; review an exterior, interior and face before production. Preserve deliberate warm lights and scene-specific moods. This is an opt-in profile, not a match to any reference reel."
+}

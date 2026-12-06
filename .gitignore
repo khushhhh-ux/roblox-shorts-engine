@@ -1,0 +1,63 @@
+# Credentials and local authentication
+.env
+.env.*
+!.env.example
+.npmrc
+credentials.json
+secrets.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Installed dependencies, browser downloads and caches
+node_modules/
+.cache/
+.puppeteer/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Generated videos, narration, render pieces and review files
+out/
+stills/
+voice/
+done/
+renders/
+recordings/
+frames/
+coverage/
+*.mp4
+*.webm
+*.mov
+*.mkv
+*.avi
+*.m4v
+*.log
+*.tmp
+*.bak
+*.lock
+!package-lock.json
+!npm-shrinkwrap.json
+
+# Downloaded model caches and machine-specific optional asset junction
+/template/models/
+/template/kits/kenney
+/template/history.json
+/template/world.json
+/template/world.txt
+/template/ledger.txt
+
+# Source archives are not needed to run the engine
+*.zip
+*.7z
+*.tar
+*.gz
+
+# Editor and operating-system metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

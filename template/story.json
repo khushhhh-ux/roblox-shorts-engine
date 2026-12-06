@@ -1,0 +1,355 @@
+{
+  "format": "vertical",
+  "fps": 30,
+  "genre": "comedy",
+  "premise": "In this town, every time you huss, a HAMMER appears over your head and SLAMS down. The cameraman doesn't huss — he documents. His little brother gets trapped. Only a true huss saves him.",
+  "device": "hammer",
+  "captionCase": "upper",
+  "captionSize": 0.08,
+  "captionY": 0.78,
+  "captionKeyColor": "#E8452C",
+  "captionColor": "#FFE600",
+  "captionStroke": 0.18,
+  "captionShadow": 0.35,
+  "captionWords": 3,
+  "captions": true,
+  "music": "audio/bg.mp3",
+  "cast": [
+    { "name": "cameraman", "outfit": "press", "role": "kid", "personality": "calm", "face": "cameraman" },
+    { "name": "brother", "outfit": "builder", "role": "kid", "personality": "cheerful", "face": "brother" },
+    { "name": "mayor", "outfit": "mayor", "role": "boss", "personality": "stern", "face": "mayor" },
+    { "name": "firefighter", "outfit": "firefighter", "role": "worker", "personality": "brave", "face": "firefighter" },
+    { "name": "npc1", "outfit": "construction", "role": "worker", "personality": "tough", "face": "npc1" },
+    { "name": "npc2", "outfit": "office", "role": "worker", "personality": "nervous", "face": "npc2" }
+  ],
+  "gestures": {
+    "camera_click": { "why": "takes a photo, flash", "snap": true, "armR": [80, 30], "armL": [100, -20], "torso": [-5, 0, 0] },
+    "camera_lower": { "why": "lowers camera, thoughtful", "armR": [140, 20], "armL": [140, -20], "torso": [8, 0, 0] },
+    "wrench_tap": { "why": "taps wrench on palm", "snap": true, "armR": [90, 45], "torso": [0, 0, 5] },
+    "hammer_flinch": { "why": "flinches as hammer appears", "snap": true, "armR": [160, 60], "armL": [160, -60], "torso": [-15, 0, 0], "tilt": [-10, 0] },
+    "hammer_brace": { "why": "braces for impact, wide stance", "armR": [120, 30], "armL": [120, -30], "torso": [10, 0, 0], "drop": 1.5 },
+    "scaffold_reach": { "why": "reaches up toward trapped brother", "armR": [30, 80], "armL": [30, -80], "torso": [-20, 0, 0] },
+    "true_huss_chest": { "why": "hand on chest, vulnerable admission", "snap": true, "armR": [60, 10], "torso": [5, 0, 0] },
+    "giant_hammer_swing": { "why": "massive hammer swings down", "snap": true, "armR": [20, 80], "torso": [-30, 0, 0], "tilt": [-20, 0] },
+    "laugh_uncaught": { "why": "can't stop hussing, laughing", "armR": [100, 40], "armL": [100, -40], "torso": [15, 0, 5] },
+    "staircase_build": { "why": "watches hammer tower become stairs", "armR": [130, 20], "armL": [130, -20], "torso": [-10, 0, 0] }
+  },
+  "loops": {
+    "camera_idle": { "ch": "armR", "axis": 0, "amp": 3, "hz": 0.5, "why": "subtle camera adjust" },
+    "nervous_tap": { "ch": "armR", "axis": 2, "amp": 8, "hz": 4, "why": "tapping foot/wrench nervously" },
+    "hammer_hover": { "ch": "torso", "axis": 1, "amp": 2, "hz": 2, "why": "hammer floating overhead" }
+  },
+  "beats": [
+    {
+      "index": 0,
+      "line": "In this town, every time you huss, a hammer appears over your head and slams down.",
+      "place": "town square",
+      "style": "cinematic",
+      "scene": "hook",
+      "see": "Wide shot of town square. A kid husses — a toy hammer POOF appears and bonks him. Another kid husses bigger — a sledgehammer CRASHES down, crater in pavement.",
+      "how": ["establish", "cause", "result"],
+      "blocking": { "cameraman": { "at": "center", "pose": "stand" }, "npc1": { "at": "fountain:left", "pose": "stand" }, "npc2": { "at": "fountain:right", "pose": "stand" } },
+      "shots": [
+        { "on": 0, "who": [], "subject": "town square", "camera": "wide", "frame": "wide", "duration": 2.5 },
+        { "on": "huss", "who": ["npc1"], "subject": "npc1", "camera": "left", "frame": "medium", "face": { "npc1": "smirk" }, "act": { "npc1": [{ "on": 0, "pose": "hammer_flinch", "ease": "snap" }] }, "has": [{ "thing": "toy_hammer", "hold": true }], "sfx": "pop" },
+        { "on": "bonks", "who": ["npc1"], "subject": "toy_hammer", "camera": "front", "frame": "face", "face": { "npc1": "surprised" }, "sfx": "bonk" },
+        { "on": "husses bigger", "who": ["npc2"], "subject": "npc2", "camera": "right", "frame": "medium", "face": { "npc2": "fierce" }, "act": { "npc2": [{ "on": 0, "pose": "hammer_brace", "ease": "snap" }] }, "has": [{ "thing": "sledgehammer", "hold": true, "size": 2 }], "sfx": "thunder" },
+        { "on": "crater", "who": [], "subject": "pavement", "camera": "top", "frame": "wide", "sfx": "crash" }
+      ]
+    },
+    {
+      "index": 1,
+      "line": "A tiny huss makes a toy hammer. A real huss makes a sledgehammer that leaves a crater.",
+      "place": "town square",
+      "style": "cinematic",
+      "scene": "rule_explain",
+      "see": "Split screen: left side, giggle → toy hammer. Right side, belly laugh → sledgehammer crater. Numbers appear: 1 lb vs 50 lbs.",
+      "how": ["insert", "insert", "sign"],
+      "blocking": {},
+      "shots": [
+        { "on": "tiny", "who": [], "subject": "toy_hammer", "camera": "front", "frame": "face", "has": [{ "thing": "toy_hammer", "at": "air", "size": 0.3 }], "sfx": "poof" },
+        { "on": "real", "who": [], "subject": "sledgehammer", "camera": "front", "frame": "face", "has": [{ "thing": "sledgehammer", "at": "air", "size": 2 }], "sfx": "thunder" },
+        { "on": "numbers", "who": [], "subject": "sign", "camera": "front", "frame": "wide", "has": [{ "thing": "sign", "hold": false, "at": "center", "size": 1.5 }] }
+      ]
+    },
+    {
+      "index": 2,
+      "line": "Last week the mayor hussed at a ribbon cutting. Spent the ceremony in a 3-foot hole.",
+      "place": "town hall steps",
+      "style": "cinematic",
+      "scene": "funny_example",
+      "see": "Mayor at podium, giant scissors. He husses — MASSIVE hammer slams him into ground. Only his top hat visible. Firefighter pulls him out by the hat.",
+      "how": ["establish", "cause", "result", "reaction"],
+      "blocking": { "mayor": { "at": "podium", "pose": "stand" }, "firefighter": { "at": "podium:right", "pose": "stand" } },
+      "shots": [
+        { "on": "mayor", "who": ["mayor"], "subject": "mayor", "camera": "left", "frame": "medium", "face": { "mayor": "smug" } },
+        { "on": "hussed", "who": ["mayor"], "subject": "mayor", "camera": "front", "frame": "medium", "face": { "mayor": "shocked" }, "act": { "mayor": [{ "on": 0, "pose": "giant_hammer_swing", "ease": "snap" }] }, "has": [{ "thing": "giant_hammer", "hold": false, "size": 3 }], "sfx": "thunder" },
+        { "on": "hole", "who": ["mayor", "firefighter"], "subject": "mayor", "camera": "right", "frame": "wide", "face": { "mayor": "hollow", "firefighter": "calm" }, "act": { "firefighter": [{ "on": 0.5, "pose": "scaffold_reach", "ease": "smooth" }] }, "sfx": "pull" },
+        { "on": "hat", "who": [], "subject": "top hat", "camera": "front", "frame": "face", "sfx": "pop" }
+      ]
+    },
+    {
+      "index": 3,
+      "line": "So nobody husses. Construction workers wear triple hard hats. The cinema only shows silent films.",
+      "place": "construction site",
+      "style": "cinematic",
+      "scene": "town_copes",
+      "see": "Construction site: every worker wears 3 hard hats stacked. Cinema marquee: 'NOW PLAYING: THE SILENT ERA (AGAIN)'. NPC carries umbrella indoors.",
+      "how": ["establish", "whole", "insert"],
+      "blocking": { "npc1": { "at": "scaffold:base", "pose": "stand" }, "npc2": { "at": "cinema:door", "pose": "stand" } },
+      "shots": [
+        { "on": "nobody", "who": ["npc1", "npc2"], "subject": "npc1", "camera": "wide", "frame": "wide", "face": { "npc1": "stern", "npc2": "nervous" } },
+        { "on": "hard hats", "who": ["npc1"], "subject": "npc1", "camera": "low", "frame": "medium", "face": { "npc1": "serious" }, "has": [{ "thing": "hard_hat", "hold": false, "size": 1 }, { "thing": "hard_hat", "hold": false, "size": 1, "at": "head:top" }, { "thing": "hard_hat", "hold": false, "size": 1, "at": "head:top:top" }] },
+        { "on": "silent films", "who": [], "subject": "marquee", "camera": "front", "frame": "wide", "has": [{ "thing": "sign", "at": "wall", "size": 2 }] }
+      ]
+    },
+    {
+      "index": 4,
+      "line": "And me? I'm the cameraman. I don't huss. I document. Zero huss streak: 847 days.",
+      "place": "town square",
+      "style": "cinematic",
+      "scene": "me_intro",
+      "see": "Cameraman leans against fountain, press badge, camera ready. Counter on screen: 'HUSS STREAK: 847 DAYS'. He adjusts lens, smirks.",
+      "how": ["establish", "action", "insert", "reaction"],
+      "blocking": { "cameraman": { "at": "fountain:edge", "pose": "stand" } },
+      "shots": [
+        { "on": "me", "who": ["cameraman"], "subject": "cameraman", "camera": "left", "frame": "medium", "face": { "cameraman": "smirk" } },
+        { "on": "document", "who": ["cameraman"], "subject": "cameraman", "camera": "right", "frame": "medium", "act": { "cameraman": [{ "on": 0, "pose": "camera_click", "ease": "snap" }] }, "sfx": "shutter" },
+        { "on": "streak", "who": [], "subject": "counter", "camera": "front", "frame": "face", "has": [{ "thing": "counter", "at": "air", "size": 1.2 }] },
+        { "on": "days", "who": ["cameraman"], "subject": "cameraman", "camera": "front", "frame": "face", "face": { "cameraman": "smug" } }
+      ]
+    },
+    {
+      "index": 5,
+      "line": "My little brother? He's a builder. Carries a wrench everywhere. Fixed the slide, the gate, Mrs. Chen's toaster. 14 fixes this month.",
+      "place": "playground",
+      "style": "cinematic",
+      "scene": "brother_intro",
+      "see": "Brother at playground, wrench on belt. Montage: tightens slide bolt, gate hinge, toaster. Counter: 'FIXES THIS MONTH: 14'. He wipes hands, grins.",
+      "how": ["establish", "action", "action", "action", "reaction"],
+      "blocking": { "brother": { "at": "slide:ladder", "pose": "stand" } },
+      "shots": [
+        { "on": "brother", "who": ["brother"], "subject": "brother", "camera": "left", "frame": "medium", "face": { "brother": "cheerful" } },
+        { "on": "wrench", "who": ["brother"], "subject": "brother", "camera": "right", "frame": "medium", "act": { "brother": [{ "on": 0, "pose": "wrench_tap", "ease": "snap" }] }, "has": [{ "thing": "wrench", "hold": true }], "sfx": "clink" },
+        { "on": "slide", "who": ["brother"], "subject": "brother", "camera": "left", "frame": "medium", "act": { "brother": [{ "on": 0, "pose": "wrench_tap", "ease": "smooth" }] }, "sfx": "tighten" },
+        { "on": "gate", "who": ["brother"], "subject": "brother", "camera": "right", "frame": "medium", "sfx": "tighten" },
+        { "on": "toaster", "who": ["brother"], "subject": "brother", "camera": "left", "frame": "medium", "sfx": "ding" },
+        { "on": "grins", "who": ["brother"], "subject": "brother", "camera": "front", "frame": "face", "face": { "brother": "happy" } }
+      ]
+    },
+    {
+      "index": 6,
+      "line": "Then Tuesday. Scaffold collapse at the high-rise. Brother's on level 12. 5,000 pounds of steel on his leg.",
+      "place": "construction site",
+      "style": "cinematic",
+      "scene": "crisis",
+      "see": "High-rise scaffold twisted. Brother trapped, leg under steel beam. Firefighter measures: '5,000 lbs. Crane's 4 hours out.' Cameraman watches through lens.",
+      "how": ["establish", "insert", "reaction", "action"],
+      "blocking": { "cameraman": { "at": "site:perimeter", "pose": "stand" }, "brother": { "at": "scaffold:level12", "pose": "lie" }, "firefighter": { "at": "site:base", "pose": "stand" } },
+      "shots": [
+        { "on": "Tuesday", "who": [], "subject": "high-rise", "camera": "wide", "frame": "wide" },
+        { "on": "collapse", "who": ["brother"], "subject": "brother", "camera": "left", "frame": "medium", "face": { "brother": "scared" }, "has": [{ "thing": "steel_beam", "hold": false, "size": 3, "at": "leg" }] },
+        { "on": "5000", "who": ["firefighter"], "subject": "firefighter", "camera": "right", "frame": "medium", "face": { "firefighter": "serious" }, "has": [{ "thing": "clipboard", "hold": true }] },
+        { "on": "crane", "who": ["firefighter"], "subject": "firefighter", "camera": "right", "frame": "medium", "face": { "firefighter": "grim" } },
+        { "on": "watches", "who": ["cameraman"], "subject": "cameraman", "camera": "over", "over": "cameraman", "frame": "medium", "face": { "cameraman": "nervous" }, "act": { "cameraman": [{ "on": 0, "pose": "camera_lower", "ease": "smooth" }] } }
+      ]
+    },
+    {
+      "index": 7,
+      "line": "Then I got an idea. A hammer big enough could lift 5,000 pounds. But I'd have to huss.",
+      "place": "construction site",
+      "style": "cinematic",
+      "scene": "idea",
+      "see": "Cameraman lowers camera. Lightbulb moment. Looks at brother, looks at own press badge. 'I'd have to huss.'",
+      "how": ["reaction", "metaphor", "action"],
+      "blocking": { "cameraman": { "at": "site:perimeter", "pose": "stand" } },
+      "shots": [
+        { "on": "idea", "who": ["cameraman"], "subject": "cameraman", "camera": "front", "frame": "face", "face": { "cameraman": "think" } },
+        { "on": "big enough", "who": [], "subject": "thought_bubble", "camera": "front", "frame": "wide", "has": [{ "thing": "giant_hammer", "at": "air", "size": 4 }] },
+        { "on": "huss", "who": ["cameraman"], "subject": "cameraman", "camera": "left", "frame": "medium", "face": { "cameraman": "grim" }, "act": { "cameraman": [{ "on": 0, "pose": "true_huss_chest", "ease": "snap" }] } }
+      ]
+    },
+    {
+      "index": 8,
+      "line": "Try one. A whisper huss. 'Huss.' Toy hammer. Lifts my shoelace. 0.02 pounds.",
+      "place": "construction site",
+      "style": "cinematic",
+      "scene": "try1",
+      "see": "Cameraman whispers. Tiny toy hammer POOF. Lifts one shoelace. Counter: '0.02 LBS'. Brother watches through gap in steel.",
+      "how": ["action", "result", "insert", "reaction"],
+      "blocking": { "cameraman": { "at": "site:perimeter", "pose": "stand" }, "brother": { "at": "scaffold:level12", "pose": "lie" } },
+      "shots": [
+        { "on": "whisper", "who": ["cameraman"], "subject": "cameraman", "camera": "left", "frame": "medium", "face": { "cameraman": "whisper" }, "act": { "cameraman": [{ "on": 0, "pose": "hammer_flinch", "ease": "snap" }] }, "sfx": "poof" },
+        { "on": "toy", "who": [], "subject": "toy_hammer", "camera": "front", "frame": "face", "has": [{ "thing": "toy_hammer", "hold": false, "size": 0.3 }] },
+        { "on": "shoelace", "who": ["cameraman"], "subject": "shoelace", "camera": "low", "frame": "face", "sfx": "lift" },
+        { "on": "0.02", "who": [], "subject": "counter", "camera": "front", "frame": "face", "has": [{ "thing": "counter", "at": "air", "size": 1 }] },
+        { "on": "brother watches", "who": ["brother"], "subject": "brother", "camera": "over", "over": "brother", "frame": "medium", "face": { "brother": "hopeful" } }
+      ]
+    },
+    {
+      "index": 9,
+      "line": "Try two. A mutter huss. 'Huss huss.' Mallet. Lifts my coffee thermos. 1.3 pounds.",
+      "place": "construction site",
+      "style": "cinematic",
+      "scene": "try2",
+      "see": "Cameraman mutters. Rubber mallet appears. Lifts thermos. Counter: '1.3 LBS'. Brother taps steel beam — 'Come on!'",
+      "how": ["action", "result", "insert", "reaction"],
+      "blocking": { "cameraman": { "at": "site:perimeter", "pose": "stand" }, "brother": { "at": "scaffold:level12", "pose": "lie" } },
+      "shots": [
+        { "on": "mutter", "who": ["cameraman"], "subject": "cameraman", "camera": "left", "frame": "medium", "face": { "cameraman": "determined" }, "act": { "cameraman": [{ "on": 0, "pose": "hammer_flinch", "ease": "snap" }] }, "sfx": "poof" },
+        { "on": "mallet", "who": [], "subject": "mallet", "camera": "front", "frame": "face", "has": [{ "thing": "mallet", "hold": false, "size": 0.8 }] },
+        { "on": "thermos", "who": ["cameraman"], "subject": "thermos", "camera": "low", "frame": "face", "sfx": "lift" },
+        { "on": "1.3", "who": [], "subject": "counter", "camera": "front", "frame": "face", "has": [{ "thing": "counter", "at": "air", "size": 1 }] },
+        { "on": "come on", "who": ["brother"], "subject": "brother", "camera": "over", "over": "brother", "frame": "medium", "face": { "brother": "desperate" } }
+      ]
+    },
+    {
+      "index": 10,
+      "line": "Try three. A fake huss. Forced. 'HUSS HUSS HUSS.' Sledgehammer. Crater. 47 pounds. Still not 5,000.",
+      "place": "construction site",
+      "style": "cinematic",
+      "scene": "try3",
+      "see": "Cameraman forces it. Sledgehammer CRASHES. Pavement crater. Counter: '47 LBS'. Brother's face falls. 'It's not enough.'",
+      "how": ["action", "result", "insert", "reaction"],
+      "blocking": { "cameraman": { "at": "site:perimeter", "pose": "stand" }, "brother": { "at": "scaffold:level12", "pose": "lie" } },
+      "shots": [
+        { "on": "fake", "who": ["cameraman"], "subject": "cameraman", "camera": "left", "frame": "medium", "face": { "cameraman": "strained" }, "act": { "cameraman": [{ "on": 0, "pose": "hammer_brace", "ease": "snap" }] }, "sfx": "thunder" },
+        { "on": "sledgehammer", "who": [], "subject": "sledgehammer", "camera": "front", "frame": "wide", "has": [{ "thing": "sledgehammer", "hold": false, "size": 2 }], "sfx": "crash" },
+        { "on": "crater", "who": [], "subject": "crater", "camera": "top", "frame": "wide" },
+        { "on": "47", "who": [], "subject": "counter", "camera": "front", "frame": "face", "has": [{ "thing": "counter", "at": "air", "size": 1 }] },
+        { "on": "not enough", "who": ["brother"], "subject": "brother", "camera": "over", "over": "brother", "frame": "medium", "face": { "brother": "crying" } }
+      ]
+    },
+    {
+      "index": 11,
+      "line": "I was out of tries. Except one. The thing I never say. 'I'm scared I'm not funny anymore.'",
+      "place": "construction site",
+      "style": "cinematic",
+      "scene": "true_huss",
+      "see": "Cameraman drops camera. Hand on chest. Quiet admission. 'I'm scared I'm not funny anymore.' No joke. Just truth.",
+      "how": ["reaction", "hold", "action"],
+      "blocking": { "cameraman": { "at": "site:perimeter", "pose": "stand" } },
+      "shots": [
+        { "on": "out of tries", "who": ["cameraman"], "subject": "cameraman", "camera": "left", "frame": "medium", "face": { "cameraman": "defeated" }, "act": { "cameraman": [{ "on": 0, "pose": "camera_lower", "ease": "smooth" }] } },
+        { "on": "except one", "who": ["cameraman"], "subject": "cameraman", "camera": "front", "frame": "face", "face": { "cameraman": "vulnerable" }, "act": { "cameraman": [{ "on": 0, "pose": "true_huss_chest", "ease": "snap" }] } },
+        { "on": "scared", "who": ["cameraman"], "subject": "cameraman", "camera": "right", "frame": "face", "face": { "cameraman": "crying" }, "holds": 1 },
+        { "on": "funny anymore", "who": ["cameraman"], "subject": "cameraman", "camera": "front", "frame": "face", "face": { "cameraman": "hollow" } }
+      ]
+    },
+    {
+      "index": 12,
+      "line": "POOF. A hammer the size of a school bus. Slammed the steel beam 20 feet up. Brother walked out.",
+      "place": "construction site",
+      "style": "cinematic",
+      "scene": "giant",
+      "see": "MASSIVE hammer appears — school bus size. SLAMS beam upward. Brother slides out, dusts off. Counter: '5,000 LBS. DONE.'",
+      "how": ["cause", "result", "insert", "reaction"],
+      "blocking": { "cameraman": { "at": "site:perimeter", "pose": "stand" }, "brother": { "at": "scaffold:level12", "pose": "stand" } },
+      "shots": [
+        { "on": "POOF", "who": [], "subject": "giant_hammer", "camera": "wide", "frame": "wide", "has": [{ "thing": "giant_hammer", "hold": false, "size": 10 }], "sfx": "thunder" },
+        { "on": "slammed", "who": [], "subject": "steel_beam", "camera": "left", "frame": "wide", "sfx": "metal_groan" },
+        { "on": "20 feet", "who": ["brother"], "subject": "brother", "camera": "right", "frame": "medium", "face": { "brother": "amazed" }, "act": { "brother": [{ "on": 0, "pose": "stand", "ease": "smooth" }] } },
+        { "on": "walked out", "who": ["brother"], "subject": "brother", "camera": "front", "frame": "medium", "face": { "brother": "relieved" } },
+        { "on": "DONE", "who": [], "subject": "counter", "camera": "front", "frame": "face", "has": [{ "thing": "counter", "at": "air", "size": 1.5 }] }
+      ]
+    },
+    {
+      "index": 13,
+      "line": "But I couldn't stop hussing. Kept going. 'Scared I'll never get a real job.' 'Scared Mom's disappointed.' Hammers wouldn't stop.",
+      "place": "construction site",
+      "style": "cinematic",
+      "scene": "catch",
+      "see": "Cameraman laughing/crying. Hammers raining down — each confession = new hammer. Tower of hammers building around him. 12 hammers. 20. 50.",
+      "how": ["action", "result", "whole", "metaphor"],
+      "blocking": { "cameraman": { "at": "site:perimeter", "pose": "stand" }, "brother": { "at": "site:base", "pose": "stand" } },
+      "shots": [
+        { "on": "couldn't stop", "who": ["cameraman"], "subject": "cameraman", "camera": "left", "frame": "medium", "face": { "cameraman": "laughing_crying" }, "act": { "cameraman": [{ "on": 0, "pose": "laugh_uncaught", "ease": "smooth" }] }, "sfx": "poof" },
+        { "on": 'real job', "who": [], "subject": "hammer_tower", "camera": "wide", "frame": "wide", "has": [{ "thing": "giant_hammer", "hold": false, "size": 8, "at": "tower:1" }], "sfx": "thud" },
+        { "on": "Mom's disappointed", "who": [], "subject": "hammer_tower", "camera": "right", "frame": "wide", "has": [{ "thing": "giant_hammer", "hold": false, "size": 8, "at": "tower:2" }], "sfx": "thud" },
+        { "on": "wouldn't stop", "who": [], "subject": "hammer_tower", "camera": "top", "frame": "wide", "has": [{ "thing": "giant_hammer", "hold": false, "size": 6, "at": "tower:many" }] },
+        { "on": "50", "who": ["cameraman", "brother"], "subject": "cameraman", "camera": "front", "frame": "wide", "face": { "cameraman": "manic", "brother": "worried" } }
+      ]
+    },
+    {
+      "index": 14,
+      "line": "Brother yelled up, 'Think of something boring!' 'Homework.' Nothing. 'Dentist.' Nothing.",
+      "place": "construction site",
+      "style": "cinematic",
+      "scene": "brother_help",
+      "see": "Brother at base of hammer tower. Cups hands. 'Think of something boring!' Cameraman: 'Homework.' Hammer pauses. 'Dentist.' Hammer pauses. Still hussing.",
+      "how": ["action", "reaction", "action", "reaction"],
+      "blocking": { "cameraman": { "at": "site:perimeter", "pose": "stand" }, "brother": { "at": "site:base", "pose": "stand" } },
+      "shots": [
+        { "on": "boring", "who": ["brother"], "subject": "brother", "camera": "low", "frame": "medium", "face": { "brother": "desperate" }, "act": { "brother": [{ "on": 0, "pose": "scaffold_reach", "ease": "snap" }] } },
+        { "on": "Homework", "who": ["cameraman"], "subject": "cameraman", "camera": "over", "over": "cameraman", "frame": "medium", "face": { "cameraman": "thinking" } },
+        { "on": "Nothing", "who": [], "subject": "hammer_tower", "camera": "wide", "frame": "wide" },
+        { "on": "Dentist", "who": ["cameraman"], "subject": "cameraman", "camera": "over", "over": "cameraman", "frame": "medium", "face": { "cameraman": "thinking" } },
+        { "on": "Nothing", "who": [], "subject": "hammer_tower", "camera": "wide", "frame": "wide" }
+      ]
+    },
+    {
+      "index": 15,
+      "line": "Then the whole town looked up. 400 people saw the hammer tower. And 400 people hussed at once.",
+      "place": "town square",
+      "style": "cinematic",
+      "scene": "town_husses",
+      "see": "Wide pan: town square, construction site, cinema, city hall. Everyone looks up. 400 people huss simultaneously. Sky fills with hammers.",
+      "how": ["establish", "whole", "cause", "result"],
+      "blocking": { "npc1": { "at": "square:center", "pose": "stand" }, "npc2": { "at": "square:left", "pose": "stand" }, "mayor": { "at": "hall:steps", "pose": "stand" }, "firefighter": { "at": "site:base", "pose": "stand" } },
+      "shots": [
+        { "on": "whole town", "who": [], "subject": "town", "camera": "wide", "frame": "wide" },
+        { "on": "looked up", "who": ["npc1", "npc2", "mayor", "firefighter"], "subject": "crowd", "camera": "low", "frame": "wide", "face": { "npc1": "amazed", "npc2": "amazed", "mayor": "amazed", "firefighter": "amazed" } },
+        { "on": "400 people", "who": [], "subject": "crowd", "camera": "top", "frame": "wide" },
+        { "on": "hussed at once", "who": ["npc1", "npc2", "mayor", "firefighter"], "subject": "crowd", "camera": "front", "frame": "wide", "face": { "npc1": "fierce", "npc2": "fierce", "mayor": "fierce", "firefighter": "fierce" }, "act": { "npc1": [{ "on": 0, "pose": "hammer_flinch", "ease": "snap" }], "npc2": [{ "on": 0.1, "pose": "hammer_flinch", "ease": "snap" }], "mayor": [{ "on": 0.2, "pose": "hammer_flinch", "ease": "snap" }], "firefighter": [{ "on": 0.3, "pose": "hammer_flinch", "ease": "snap" }] }, "has": [{ "thing": "giant_hammer", "hold": false, "size": 5 }], "sfx": "thunder_chorus" }
+      ]
+    },
+    {
+      "index": 16,
+      "line": "The sky filled with hammers. The mayor. The firefighter. My teacher from 3rd grade. We all floated down by dinner.",
+      "place": "town square",
+      "style": "cinematic",
+      "scene": "sky_hammers",
+      "see": "Sky thick with hammers — toy to building-sized. People floating down on hammer platforms. Mayor on sledgehammer. Teacher on mallet. Dinner time: everyone home.",
+      "how": ["whole", "metaphor", "action", "result"],
+      "blocking": { "mayor": { "at": "air:hammer", "pose": "stand" }, "firefighter": { "at": "air:hammer", "pose": "stand" }, "npc1": { "at": "air:hammer", "pose": "stand" } },
+      "shots": [
+        { "on": "sky filled", "who": [], "subject": "sky", "camera": "top", "frame": "wide", "has": [{ "thing": "giant_hammer", "hold": false, "size": 4, "at": "sky:many" }] },
+        { "on": "mayor", "who": ["mayor"], "subject": "mayor", "camera": "left", "frame": "medium", "face": { "mayor": "embarrassed" }, "has": [{ "thing": "sledgehammer", "hold": false, "at": "feet", "size": 3 }] },
+        { "on": "firefighter", "who": ["firefighter"], "subject": "firefighter", "camera": "right", "frame": "medium", "face": { "firefighter": "calm" }, "has": [{ "thing": "mallet", "hold": false, "at": "feet", "size": 2 }] },
+        { "on": "dinner", "who": [], "subject": "town", "camera": "wide", "frame": "wide" }
+      ]
+    },
+    {
+      "index": 17,
+      "line": "Brother came down on a claw hammer. Gave me his wrench. 'Fixed it.'",
+      "place": "construction site",
+      "style": "cinematic",
+      "scene": "brother_returns",
+      "see": "Brother descends on a claw hammer like a surfboard. Lands beside cameraman. Hands over his wrench. 'Fixed it.' Cameraman takes it, stunned.",
+      "how": ["action", "result", "reaction", "action"],
+      "blocking": { "cameraman": { "at": "site:perimeter", "pose": "stand" }, "brother": { "at": "air:claw_hammer", "pose": "stand" } },
+      "shots": [
+        { "on": "claw hammer", "who": ["brother"], "subject": "brother", "camera": "left", "frame": "medium", "face": { "brother": "cool" }, "has": [{ "thing": "claw_hammer", "hold": false, "at": "feet", "size": 2 }] },
+        { "on": "landed", "who": ["brother"], "subject": "brother", "camera": "right", "frame": "medium", "act": { "brother": [{ "on": 0, "pose": "stand", "ease": "smooth" }] } },
+        { "on": "wrench", "who": ["brother", "cameraman"], "subject": "wrench", "camera": "front", "frame": "face", "act": { "brother": [{ "on": 0, "pose": "wrench_tap", "ease": "snap" }] }, "has": [{ "thing": "wrench", "hold": true, "owner": "cameraman" }], "sfx": "clink" },
+        { "on": "Fixed it", "who": ["cameraman"], "subject": "cameraman", "camera": "front", "frame": "face", "face": { "cameraman": "soft" } }
+      ]
+    },
+    {
+      "index": 18,
+      "line": "Now the mayor wears TWO hard hats. And I've got a wrench. Still 0 huss streak though. Tomorrow's day 848.",
+      "place": "town square",
+      "style": "cinematic",
+      "scene": "last_line",
+      "see": "Mayor at podium — TWO hard hats stacked. Cameraman leans on fountain, wrench on belt, camera ready. Counter: 'HUSS STREAK: 848 DAYS'. He clicks. Flash.",
+      "how": ["establish", "action", "insert", "reaction"],
+      "blocking": { "cameraman": { "at": "fountain:edge", "pose": "stand" }, "mayor": { "at": "podium", "pose": "stand" } },
+      "shots": [
+        { "on": "mayor wears", "who": ["mayor"], "subject": "mayor", "camera": "left", "frame": "medium", "face": { "mayor": "stern" }, "has": [{ "thing": "hard_hat", "hold": false, "size": 1 }, { "thing": "hard_hat", "hold": false, "size": 1, "at": "head:top" }] },
+        { "on": "I've got a wrench", "who": ["cameraman"], "subject": "cameraman", "camera": "right", "frame": "medium", "face": { "cameraman": "smirk" }, "has": [{ "thing": "wrench", "hold": true }] },
+        { "on": "still 0", "who": [], "subject": "counter", "camera": "front", "frame": "face", "has": [{ "thing": "counter", "at": "air", "size": 1.2 }] },
+        { "on": "day 848", "who": ["cameraman"], "subject": "cameraman", "camera": "front", "frame": "face", "face": { "cameraman": "smug" }, "act": { "cameraman": [{ "on": 0, "pose": "camera_click", "ease": "snap" }] }, "sfx": "shutter" }
+      ]
+    }
+  ]
+}

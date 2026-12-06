@@ -1,0 +1,27 @@
+{
+ "pace": {
+  "shot": 3
+ },
+ "look": {
+  "brightness": 0.8,
+  "saturation": 0.8,
+  "contrast": 0.85,
+  "warmth": 0.56
+ },
+ "sound": {
+  "sfx": -0.05
+ },
+ "source": {
+  "videos": [
+   "DemLbftvhtU.mp4"
+  ],
+  "seconds": 147.57,
+  "cuts": 20,
+  "measured": {
+   "Y": 44.69,
+   "SAT": 12.29,
+   "spread": 60.72,
+   "lufs": -14.1
+  }
+ }
+}
