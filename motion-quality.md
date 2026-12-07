@@ -10,6 +10,10 @@ User feedback, 2026-12-05: the last video's moving hands travel too far from the
 - Preserve supplied character designs, resting proportions and intended gesture angles. Keep collision checks active.
 - Review a short encoded sample before a full production. Compare matching stills and encoded frames; check contact position and orientation, framing, late corrections, and arbitrary-time seeking.
 - A deliberate hand-only insert must keep the cropped sleeve's open end outside the frame for its entire path. An independent imitation hand/sleeve on a pencil does not connect it to an actor.
+- Check both sides of every movement cue. Changing a route phase must not instantly replace root heading, hand position or the whole pose. Use absolute-time anticipation, a stepping turn, acceleration, braking and a readable settle; frame-history interpolation cannot establish deterministic seeking.
+- Verify horizontal stance contact as well as floor height. A sole touching y=0 can still slide along the ground. Inspect an identifiable material point or sole corner during support, and check that the swing foot visibly lifts while the body travels.
+- Keep contact only for the task's actual interval. Show the hand leave a radio control or lever after the task, then allow a restrained reaction. Stable broken props and a settled control do not require the actor's whole body to freeze.
+- Keep a full-body action view through at least one complete step and landing before cutting to a detail. Review the motion with matched timing, cast, camera and lighting when comparing a revision.
 
 ## Implemented template changes
 

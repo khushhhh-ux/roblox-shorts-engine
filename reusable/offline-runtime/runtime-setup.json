@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "projectRoot": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short",
+  "sourceTemplate": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\template",
+  "sourceVersion": "3.8.1",
+  "dependencies": "C:\\Users\\HP\\Documents\\roblox skills\\motion-work\\dependencies\\node_modules",
+  "copiedRootFiles": [
+    {
+      "file": "action-language.mjs",
+      "sha256": "ec5814cd1138028dcfd362b4f4746d0d2face30dfcd0ca7a2f32621a615f1a38"
+    },
+    {
+      "file": "character.mjs",
+      "sha256": "372cc5c56f2442ab054ce2cf8ec4d5a5a977878691f35c7f217a65b6840bc3b6"
+    },
+    {
+      "file": "engine.js",
+      "sha256": "7c9d61cd3222b8208e8bc762c5697cfb53c8bb445f8d0f9cddd22cef01f7b211"
+    },
+    {
+      "file": "genre.mjs",
+      "sha256": "58c50c8f8ebbbc0a481bb7fe6c2e75ee61bb0b5cead2f46030e2b4bb659df847"
+    },
+    {
+      "file": "index.html",
+      "sha256": "b9a769cb668280129a16baebb44a09d34568d3dc8517038c8eb9cc717b96ae37"
+    },
+    {
+      "file": "lists.mjs",
+      "sha256": "4c7312749079f6043194dbccb0fa80df5e89c8efbeeb9fdea8ff4a812f3fa429"
+    },
+    {
+      "file": "mouth.mjs",
+      "sha256": "8421f76d99620b7dfbf9967b24ac9f375e7ae0e5c39607d0208897b42aa0efba"
+    },
+    {
+      "file": "package.json",
+      "sha256": "775c98bfa80d4dcb0528656fa609df1424d8f89cf9899c464f8878e93d47366f"
+    },
+    {
+      "file": "pf.mjs",
+      "sha256": "3e89ad2af3b0c7bfdec7507ed226f176501f60a2a6af975f53d3f58e494f481a"
+    },
+    {
+      "file": "places-check.mjs",
+      "sha256": "3711c5de5df6ae0853fd4cf39c15a0e1f8dd8e2c0a996acd1b70dba40683c9b6"
+    },
+    {
+      "file": "plan-check.mjs",
+      "sha256": "ced16f5b677b3f8d6cd4b838d27c3c6ca0b7de062d8b13f7965827b897f79e8b"
+    },
+    {
+      "file": "plan-scene.mjs",
+      "sha256": "f0fe8304f72893a6c8da93bee1c77b3b8493945ad8a6ab9ad64b3920da1fe955"
+    },
+    {
+      "file": "render-cache.mjs",
+      "sha256": "416b7f40ae479114acc1eccc0ffccf7a5a1e726edb3c7921e9589a415311cd41"
+    },
+    {
+      "file": "render.mjs",
+      "sha256": "97d54f1c6d98ec352cf3d00dad535a5020630113352255d562144c7a07645e78"
+    },
+    {
+      "file": "shuriken.json",
+      "sha256": "9757db4443cef06219c43a70eb46d1807e382fec07d5ce08737ce2cfc07bd386"
+    },
+    {
+      "file": "sk.mjs",
+      "sha256": "4f9a51425a91580650b61a58b2e0366f6b2aa9a77e00713c35096d6baaff378d"
+    },
+    {
+      "file": "taste.mjs",
+      "sha256": "319ba445298f1eb169fdbf0309d12a1c7f036b0d4eba3d54bfbf5736aff6406f"
+    },
+    {
+      "file": "VERSION",
+      "sha256": "8366b0a6a2bd18fbaf821765e4908b8408fbafe3ba962e7d6b32b8b9e0486254"
+    },
+    {
+      "file": "visual-settings.mjs",
+      "sha256": "4c39dbc161e833a83fb64c86f8eb0f57142a010f37eb5d5cd8f0635f9f31f64b"
+    },
+    {
+      "file": "voice-config.mjs",
+      "sha256": "e9c726f3b5b658c253dfac742044dc2a282911494f1c39dd90775faadc78d25b"
+    },
+    {
+      "file": "voice.mjs",
+      "sha256": "68264a5c33e30cd027040362d4adc1e74a87be1d290b89290fe60bb0390da764"
+    }
+  ],
+  "copiedCustomFiles": [
+    {
+      "file": "custom/chant-bubbles.js",
+      "sha256": "712efdf2c3ebe7af85f327c82ee85ecbcf84aa3ff917a8a39601f4b1380796c0"
+    },
+    {
+      "file": "custom/clock.js",
+      "sha256": "64daf331645b90693ce10153d17eb6e7ac78f6442360f673084b4f875bfa089d"
+    },
+    {
+      "file": "custom/comment-counter.js",
+      "sha256": "eab5df5f9076cebcdb87e881f9cf2857437e6f66441f5532d9addf935507f44f"
+    },
+    {
+      "file": "custom/letter-card.js",
+      "sha256": "68fc75062758bac780703796e9bcaa1a7af5e165c2514e4c71e3459cc64f68b1"
+    },
+    {
+      "file": "custom/portal.js",
+      "sha256": "477ee7bede9146d570cc6ec92513a0747dc7d0f1ecfca58e35027c0b3780ba19"
+    },
+    {
+      "file": "custom/question-marks.js",
+      "sha256": "502785da14907e3a69748bd03929e26df06d28ffac4b16745e5ef394669b37be"
+    },
+    {
+      "file": "custom/raining-ducks.js",
+      "sha256": "5174be31b32ed828926618be273a981ae8127601d94cf42e01d779845112f26b"
+    },
+    {
+      "file": "custom/speech-bubble.js",
+      "sha256": "2341e38f76a59d26167798533cbf11e2d6d0667f612b85c343cce2e38ce69e48"
+    },
+    {
+      "file": "custom/stat-badge.js",
+      "sha256": "2cc09c51ed3e5486b23870c0c18f3804a02ab1db4552bb5905fe24f4fd61c7c6"
+    },
+    {
+      "file": "custom/thought-bubble.js",
+      "sha256": "c844cd1ef64200b66e0cf6ba66873751100be06d96fc127a5a5952472a8d79aa"
+    }
+  ],
+  "preservedPlanningFiles": {
+    "script-draft.txt": "16680a163f397596b64e2db18bb0e12d08e0ad39b2ee9a0c63f6e651cc56f420",
+    "production-brief.md": "41546afb8d845b7251abea5dafa9677526fcbc14a59a98a65f229f91768b2da3",
+    "reference-study.md": "f6baa2afcb2957f9006442278df5e58f059a946f7d3f0b66548f759e15fc4afe"
+  },
+  "localDirectories": [
+    "custom",
+    "scenes",
+    "models",
+    "voice",
+    "out",
+    "stills",
+    "taste"
+  ],
+  "junctions": [
+    {
+      "name": "audio",
+      "target": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\template\\audio",
+      "policy": "shared-read-only; never recurse when cleaning or deleting"
+    },
+    {
+      "name": "faces",
+      "target": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\template\\faces",
+      "policy": "shared-read-only; never recurse when cleaning or deleting"
+    },
+    {
+      "name": "fonts",
+      "target": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\template\\fonts",
+      "policy": "shared-read-only; never recurse when cleaning or deleting"
+    },
+    {
+      "name": "hair",
+      "target": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\template\\hair",
+      "policy": "shared-read-only; never recurse when cleaning or deleting"
+    },
+    {
+      "name": "kits",
+      "target": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\template\\kits",
+      "policy": "shared-read-only; never recurse when cleaning or deleting"
+    },
+    {
+      "name": "lib",
+      "target": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\template\\lib",
+      "policy": "shared-read-only; never recurse when cleaning or deleting"
+    },
+    {
+      "name": "outfits",
+      "target": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\template\\outfits",
+      "policy": "shared-read-only; never recurse when cleaning or deleting"
+    },
+    {
+      "name": "styles",
+      "target": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\template\\styles",
+      "policy": "shared-read-only; never recurse when cleaning or deleting"
+    },
+    {
+      "name": "textures",
+      "target": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\template\\textures",
+      "policy": "shared-read-only; never recurse when cleaning or deleting"
+    },
+    {
+      "name": "vehicles",
+      "target": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\template\\vehicles",
+      "policy": "shared-read-only; never recurse when cleaning or deleting"
+    },
+    {
+      "name": "node_modules",
+      "target": "C:\\Users\\HP\\Documents\\roblox skills\\motion-work\\dependencies\\node_modules",
+      "policy": "shared-read-only; never recurse when cleaning or deleting"
+    }
+  ],
+  "modelsIndex": {
+    "path": "models/index.json",
+    "schema": "object keyed by model ID",
+    "initialEntryCount": 0
+  },
+  "verification": {
+    "invocation": "node .runtime-checks/verify-runtime.mjs",
+    "report": ".runtime-checks/verification.json",
+    "scope": "syntax, paths, source hashes, and no-network synthetic guard harness; planner never invoked"
+  },
+  "planner": {
+    "invocation": "node run-planner-offline.mjs [scene-name] [--force] [--strict]",
+    "nativeOfflineOption": false,
+    "guard": "planner-offline-guard.mjs",
+    "blockedModelLog": "out/planner-offline-blocked.jsonl",
+    "animationLibrary": "out/planner-anim-library.json",
+    "checks": "original planner and render checks unchanged",
+    "limitation": "Node-level prevention for trusted local scripts, not an operating-system sandbox; junctions are writable outside this guarded planner."
+  },
+  "skipped": [
+    "story.json",
+    ".env and .env.example",
+    "setup.mjs",
+    "assets.mjs",
+    "install/",
+    "tests/",
+    "scenes/",
+    "taste/ reference-analysis outputs",
+    "generated/private content"
+  ]
+}

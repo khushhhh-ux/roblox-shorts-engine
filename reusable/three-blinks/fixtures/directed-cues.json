@@ -1,0 +1,173 @@
+{
+  "duration": 41.77,
+  "cues": {
+    "warningStart": 0.9,
+    "hideStart": 2.1,
+    "hideEnd": 2.945,
+    "radioBlinkStart": 9.184,
+    "radioWarnStart": 11.917,
+    "redStart": 14.542,
+    "portalOpenStart": 15.548,
+    "portalOpenEnd": 17.1,
+    "emergeStart": 16.9,
+    "emergeEnd": 19.8,
+    "jaxBackStart": 20.037,
+    "jaxBackEnd": 20.95,
+    "lampAStart": 20.35,
+    "lampAHit": 21.7,
+    "lampBStart": 23.1,
+    "lampBHit": 24.415,
+    "traceStart": 26.345,
+    "traceEnd": 28.7,
+    "retreatStart": 29.244,
+    "retreatEnd": 31.85,
+    "jaxRunStart": 31.9,
+    "jaxRunEnd": 33.12,
+    "graspStart": 33.15,
+    "graspEnd": 33.55,
+    "pullStart": 33.58,
+    "pullEnd": 34.4,
+    "sealStart": 35.25,
+    "sealEnd": 36.16
+  },
+  "warningCues": {
+    "warningStart": 0.9,
+    "lockStart": 3.005,
+    "lockEnd": 3.565,
+    "shutterStart": 3.805,
+    "shutterEnd": 4.405,
+    "duckStart": 4.705,
+    "duckEnd": 5.425
+  },
+  "shots": [
+    {
+      "line": 1,
+      "start": 0,
+      "subjects": [
+        "hub yard",
+        "hub lamps"
+      ]
+    },
+    {
+      "line": 2,
+      "start": 2.945,
+      "subjects": [
+        "warning door",
+        "warning shutter",
+        "warning shopkeeper"
+      ]
+    },
+    {
+      "line": 3,
+      "start": 5.576,
+      "subjects": [
+        "hub jax face",
+        "hub radio action",
+        "hub yard"
+      ]
+    },
+    {
+      "line": 4,
+      "start": 9.024,
+      "subjects": [
+        "hub radio",
+        "hub jax face"
+      ]
+    },
+    {
+      "line": 5,
+      "start": 10.957,
+      "subjects": [
+        "hub jax face",
+        "hub radio"
+      ]
+    },
+    {
+      "line": 6,
+      "start": 13.662,
+      "subjects": [
+        "hub lamps"
+      ]
+    },
+    {
+      "line": 7,
+      "start": 15.168,
+      "subjects": [
+        "hub lamp b",
+        "hub lamps"
+      ]
+    },
+    {
+      "line": 8,
+      "start": 17.576,
+      "subjects": [
+        "hub creature",
+        "hub creature head"
+      ]
+    },
+    {
+      "line": 9,
+      "start": 19.977,
+      "subjects": [
+        "hub bench",
+        "hub lamp a"
+      ]
+    },
+    {
+      "line": 10,
+      "start": 22.575,
+      "subjects": [
+        "hub lamps",
+        "hub lamp b",
+        "hub lamps"
+      ]
+    },
+    {
+      "line": 11,
+      "start": 26.245,
+      "subjects": [
+        "hub cable",
+        "hub cutoff"
+      ]
+    },
+    {
+      "line": 12,
+      "start": 29.144,
+      "subjects": [
+        "hub lamps",
+        "hub lamps"
+      ]
+    },
+    {
+      "line": 13,
+      "start": 32.479,
+      "subjects": [
+        "hub cutoff",
+        "hub lever action"
+      ]
+    },
+    {
+      "line": 14,
+      "start": 34.653,
+      "subjects": [
+        "hub lamp c",
+        "hub lamps"
+      ]
+    },
+    {
+      "line": 15,
+      "start": 36.846,
+      "subjects": [
+        "hub jax face",
+        "hub lamps"
+      ]
+    },
+    {
+      "line": 16,
+      "start": 39.06,
+      "subjects": [
+        "hub lamps"
+      ]
+    }
+  ]
+}

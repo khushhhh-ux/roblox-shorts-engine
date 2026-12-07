@@ -1,0 +1,1205 @@
+{
+  "title": "In This Town, the Lights Blink THREE Times",
+  "format": "vertical",
+  "fps": 30,
+  "directed": true,
+  "kind": "scary",
+  "genre": "horror",
+  "seed": 2026120618,
+  "premise": "The town hides when lights blink three times; the feared creature is trying to keep a doorway closed.",
+  "device": "yard lights",
+  "localProceduralSets": true,
+  "voice": {
+    "provider": "fish",
+    "id": "e0fbbf9e5123434fb77c7a7eeaacb312",
+    "model": "s2.1-pro",
+    "speed": 0.95
+  },
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.09,
+  "sound": {
+    "mood": "tense",
+    "bed": "night",
+    "music": -16
+  },
+  "captions": false,
+  "caption": {
+    "style": "low",
+    "words": 2,
+    "color": "#ffffff",
+    "keyColors": [
+      "#ffd568"
+    ],
+    "keyCase": "lower",
+    "y": 0.76
+  },
+  "keys": [
+    "lights",
+    "3",
+    "OFF",
+    "red",
+    "doorway",
+    "creature",
+    "shrank",
+    "cutoff",
+    "sealed",
+    "monster"
+  ],
+  "taste": {
+    "from": "reference-tower",
+    "look": {
+      "saturation": 1.02,
+      "contrast": 1.08,
+      "warmth": -0.04,
+      "brightness": 1.06,
+      "bloom": 0.4,
+      "ambient": 1.05,
+      "bounce": 1.15,
+      "sun": 0.7,
+      "blur": 0
+    }
+  },
+  "cast": [
+    {
+      "name": "jax",
+      "character": "drawing-town-jax",
+      "face": "focused-plain",
+      "role": "kid",
+      "personality": "brave",
+      "why": "Jax repairs radios and notices that the creature is extinguishing the lights to protect the town.",
+      "acting": {
+        "often": 0,
+        "idle": 0.25,
+        "energy": 0.8
+      }
+    }
+  ],
+  "places": [
+    {
+      "name": "the schoolyard and town",
+      "build": "world:three-blinks-town",
+      "theme": "night",
+      "time": "night",
+      "lines": [
+        "1-16"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "line": "In this town, when the lights blink 3 times, everybody hides.",
+      "scene": "story",
+      "style": "town",
+      "place": "the schoolyard and town",
+      "mode": "voiceover",
+      "speaker": "narrator",
+      "time": "night",
+      "pause": 0.18,
+      "see": "The town lights pulse exactly three times while inhabitants retreat.",
+      "how": [
+        "establish"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [],
+          "subject": "hub yard",
+          "camera": "top",
+          "frame": "wide",
+          "does": "The inhabited street, shops and school sit around the connected road.",
+          "has": [
+            {
+              "thing": "schoolyard hub",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false,
+              "cues": {
+                "warningStart": 0.9,
+                "hideStart": 2.1,
+                "hideEnd": 2.945,
+                "radioBlinkStart": 9.184,
+                "radioWarnStart": 11.917,
+                "redStart": 14.542,
+                "portalOpenStart": 15.548,
+                "portalOpenEnd": 17.1,
+                "emergeStart": 16.9,
+                "emergeEnd": 19.8,
+                "jaxBackStart": 20.037,
+                "jaxBackEnd": 20.95,
+                "lampAStart": 20.35,
+                "lampAHit": 21.7,
+                "lampBStart": 23.1,
+                "lampBHit": 24.415,
+                "traceStart": 26.345,
+                "traceEnd": 28.7,
+                "retreatStart": 29.244,
+                "retreatEnd": 31.85,
+                "jaxRunStart": 31.9,
+                "jaxRunEnd": 33.12,
+                "graspStart": 33.15,
+                "graspEnd": 33.55,
+                "pullStart": 33.58,
+                "pullEnd": 34.4,
+                "sealStart": 35.25,
+                "sealEnd": 36.16
+              }
+            },
+            {
+              "thing": "town warning",
+              "key": "three-blinks-warning",
+              "owner": "jax",
+              "at": [
+                23,
+                7.5
+              ],
+              "facing": 0,
+              "hold": false,
+              "cues": {
+                "warningStart": 0.9,
+                "lockStart": 3.005,
+                "lockEnd": 3.565,
+                "shutterStart": 3.805,
+                "shutterEnd": 4.405,
+                "duckStart": 4.705,
+                "duckEnd": 5.425
+              }
+            },
+            {
+              "thing": "hub yard",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            },
+            {
+              "thing": "rule hook",
+              "owner": "jax",
+              "at": "wall"
+            }
+          ]
+        },
+        {
+          "on": "blink",
+          "who": [],
+          "subject": "hub lamps",
+          "camera": "front",
+          "frame": "medium",
+          "does": "The yard lights blink three times while the town takes cover.",
+          "has": [
+            {
+              "thing": "hub lamps",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            },
+            {
+              "thing": "rule hook",
+              "owner": "jax",
+              "at": "wall"
+            }
+          ]
+        }
+      ],
+      "take": false
+    },
+    {
+      "line": "Doors lock. Shutters slam. Shopkeepers duck.",
+      "scene": "story",
+      "style": "town",
+      "place": "the schoolyard and town",
+      "mode": "voiceover",
+      "speaker": "narrator",
+      "pause": 0.14,
+      "see": "A door locks, a shutter closes and a shopkeeper ducks below the counter.",
+      "how": [
+        "action"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [],
+          "subject": "warning door",
+          "camera": "front",
+          "frame": "medium",
+          "does": "The actual door bolt slides firmly into its keeper.",
+          "has": [
+            {
+              "thing": "warning door",
+              "key": "three-blinks-warning",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        },
+        {
+          "on": "Shutters",
+          "who": [],
+          "subject": "warning shutter",
+          "camera": "front",
+          "frame": "face",
+          "does": "The actual shop shutters close on their hinges.",
+          "has": [
+            {
+              "thing": "warning shutter",
+              "key": "three-blinks-warning",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        },
+        {
+          "on": "Shopkeepers",
+          "who": [],
+          "subject": "warning shopkeeper",
+          "camera": "front",
+          "frame": "medium",
+          "does": "Baker Sam ducks down behind the counter.",
+          "has": [
+            {
+              "thing": "warning shopkeeper",
+              "key": "three-blinks-warning",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        }
+      ],
+      "take": false,
+      "sfx": [
+        {
+          "sound": "click",
+          "at": 0.62,
+          "gain": -3
+        },
+        {
+          "sound": "door",
+          "at": 1.46,
+          "gain": -4
+        }
+      ]
+    },
+    {
+      "line": "Except Jax. He repairs radios beside the school gate.",
+      "scene": "story",
+      "style": "town",
+      "place": "the schoolyard and town",
+      "mode": "voiceover",
+      "speaker": "narrator",
+      "see": "Jax keeps repairing his radio beside the school gate.",
+      "how": [
+        "action"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [],
+          "subject": "hub jax face",
+          "camera": "front",
+          "frame": "face",
+          "does": "Jax stays beside his repair bench while the town hides.",
+          "has": [
+            {
+              "thing": "hub jax face",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        },
+        {
+          "on": "repairs",
+          "who": [],
+          "subject": "hub radio action",
+          "camera": "right",
+          "frame": "medium",
+          "does": "His connected hand tunes the radio control on the bench.",
+          "has": [
+            {
+              "thing": "hub radio action",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        },
+        {
+          "on": "school",
+          "who": [],
+          "subject": "hub yard",
+          "camera": "top",
+          "frame": "wide",
+          "does": "The school gate, three lamps and labeled cutoff establish the yard geography.",
+          "has": [
+            {
+              "thing": "hub yard",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        }
+      ],
+      "take": false
+    },
+    {
+      "line": "His broken one only works during the blinks.",
+      "scene": "story",
+      "style": "town",
+      "place": "the schoolyard and town",
+      "mode": "voiceover",
+      "speaker": "narrator",
+      "pause": 0.22,
+      "see": "The radio indicator comes alive during the same three light pulses.",
+      "how": [
+        "plant"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [],
+          "subject": "hub radio",
+          "camera": "profile-left",
+          "frame": "medium",
+          "does": "The old radio indicator powers up only during the warning pulses.",
+          "has": [
+            {
+              "thing": "hub radio",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        },
+        {
+          "on": "works",
+          "who": [],
+          "subject": "hub jax face",
+          "camera": "left",
+          "frame": "face",
+          "does": "Jax spots the connection and looks toward the flickering lamps.",
+          "has": [
+            {
+              "thing": "hub jax face",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        }
+      ],
+      "take": false
+    },
+    {
+      "line": "But one night, it whispered, \"Turn them OFF.\"",
+      "scene": "story",
+      "style": "town",
+      "place": "the schoolyard and town",
+      "mode": "voiceover-with-radio-warning",
+      "speaker": "narrator then radio",
+      "pause": 0.32,
+      "see": "The radio indicator brightens for the warning, Turn them OFF.",
+      "how": [
+        "insert"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [],
+          "subject": "hub jax face",
+          "camera": "left",
+          "frame": "face",
+          "does": "Jax hears the radio and holds still with a closed, worried mouth.",
+          "has": [
+            {
+              "thing": "hub jax face",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        },
+        {
+          "on": "whispered",
+          "who": [],
+          "subject": "hub radio",
+          "camera": "profile-left",
+          "frame": "medium",
+          "does": "The radio indicator glows while its speaker warns Turn them OFF.",
+          "has": [
+            {
+              "thing": "hub radio",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        }
+      ],
+      "take": false,
+      "sfx": [
+        {
+          "sound": "static",
+          "at": 0.96,
+          "gain": -13
+        }
+      ]
+    },
+    {
+      "line": "The schoolyard lamps burned red.",
+      "scene": "story",
+      "style": "town",
+      "place": "the schoolyard and town",
+      "mode": "voiceover",
+      "speaker": "narrator",
+      "see": "Exactly three schoolyard lamps burn red above their connected cable.",
+      "how": [
+        "hold"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [],
+          "subject": "hub lamps",
+          "camera": "front",
+          "frame": "medium",
+          "does": "All three schoolyard lamps burn red above their real connected cable.",
+          "has": [
+            {
+              "thing": "hub lamps",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        }
+      ],
+      "take": false,
+      "holds": 1
+    },
+    {
+      "line": "Their light stretched into a doorway splitting the wall.",
+      "scene": "story",
+      "style": "town",
+      "place": "the schoolyard and town",
+      "mode": "voiceover",
+      "speaker": "narrator",
+      "pause": 0.5,
+      "see": "Red light feeds a widening split in the same school wall.",
+      "how": [
+        "reveal"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [],
+          "subject": "hub lamp b",
+          "camera": "left",
+          "frame": "medium",
+          "does": "Red light reaches from the yard lamps toward the school wall.",
+          "has": [
+            {
+              "thing": "hub lamp b",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        },
+        {
+          "on": "doorway",
+          "who": [],
+          "subject": "hub lamps",
+          "camera": "front",
+          "frame": "wide",
+          "does": "The same school wall splits into a tall red edged opening.",
+          "has": [
+            {
+              "thing": "hub lamps",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        }
+      ],
+      "take": false
+    },
+    {
+      "line": "A tall creature stepped through.",
+      "scene": "story",
+      "style": "town",
+      "place": "the schoolyard and town",
+      "mode": "voiceover",
+      "speaker": "narrator",
+      "pause": 1.1,
+      "see": "The approved creature steps completely through the opening, with planted feet.",
+      "how": [
+        "reveal"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [],
+          "subject": "hub creature",
+          "camera": "low",
+          "frame": "medium",
+          "does": "The approved creature steps completely through the school opening with planted feet.",
+          "has": [
+            {
+              "thing": "hub creature",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        },
+        {
+          "on": "stepped",
+          "who": [],
+          "subject": "hub creature head",
+          "camera": "front",
+          "frame": "face",
+          "does": "The same five red petals open above the long connected body.",
+          "has": [
+            {
+              "thing": "hub creature head",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        }
+      ],
+      "take": false
+    },
+    {
+      "line": "Jax backed away. Its claws crushed a lamp.",
+      "scene": "story",
+      "style": "town",
+      "place": "the schoolyard and town",
+      "mode": "voiceover",
+      "speaker": "narrator",
+      "pause": 0.3,
+      "see": "Jax backs away, and the creature instead grips and crushes lamp A.",
+      "how": [
+        "cause"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [],
+          "subject": "hub bench",
+          "camera": "profile-left",
+          "frame": "wide",
+          "does": "Jax recoils and takes two careful backward steps away from the creature.",
+          "has": [
+            {
+              "thing": "hub bench",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        },
+        {
+          "on": "claws",
+          "who": [],
+          "subject": "hub lamp a",
+          "camera": "left",
+          "frame": "face",
+          "does": "The connected left arm reaches, wraps three claws around lamp A and crushes its housing.",
+          "has": [
+            {
+              "thing": "hub lamp a",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        }
+      ],
+      "take": false,
+      "sfx": [
+        {
+          "sound": "thud",
+          "at": 1.723,
+          "gain": -1
+        }
+      ]
+    },
+    {
+      "line": "The doorway shrank. Another lamp broke. Smaller again.",
+      "scene": "story",
+      "style": "town",
+      "place": "the schoolyard and town",
+      "mode": "voiceover",
+      "speaker": "narrator",
+      "pause": 0.5,
+      "see": "The opening shrinks; lamp B breaks and the opening becomes smaller again.",
+      "how": [
+        "result"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [],
+          "subject": "hub lamps",
+          "camera": "front",
+          "frame": "medium",
+          "does": "The doorway shrinks as the first broken lamp stays dark.",
+          "has": [
+            {
+              "thing": "hub lamps",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        },
+        {
+          "on": "broke",
+          "who": [],
+          "subject": "hub lamp b",
+          "camera": "right",
+          "frame": "face",
+          "does": "The connected right arm grips and crushes lamp B.",
+          "has": [
+            {
+              "thing": "hub lamp b",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        },
+        {
+          "on": "Smaller",
+          "who": [],
+          "subject": "hub lamps",
+          "camera": "front",
+          "frame": "medium",
+          "does": "The same opening shrinks a second time while both crushed lamps remain broken.",
+          "has": [
+            {
+              "thing": "hub lamps",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        }
+      ],
+      "take": false,
+      "sfx": [
+        {
+          "sound": "thud",
+          "at": 1.84,
+          "gain": -1
+        }
+      ]
+    },
+    {
+      "line": "Jax traced their cable to the cutoff beside the gate.",
+      "scene": "story",
+      "style": "town",
+      "place": "the schoolyard and town",
+      "mode": "voiceover",
+      "speaker": "narrator",
+      "pause": 0.35,
+      "see": "Jax follows the visible cable to the labeled YARD LIGHTS cutoff.",
+      "how": [
+        "payoff"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [],
+          "subject": "hub cable",
+          "camera": "left",
+          "frame": "medium",
+          "does": "Jax follows the continuous power cable from the lamps toward the cutoff.",
+          "has": [
+            {
+              "thing": "hub cable",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        },
+        {
+          "on": "cutoff",
+          "who": [],
+          "subject": "hub cutoff",
+          "camera": "front",
+          "frame": "face",
+          "does": "The YARD LIGHTS label and connected cutoff lever fill the picture.",
+          "has": [
+            {
+              "thing": "hub cutoff",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        }
+      ],
+      "take": false
+    },
+    {
+      "line": "The creature backed through the opening, facing the darkness inside.",
+      "scene": "story",
+      "style": "town",
+      "place": "the schoolyard and town",
+      "mode": "voiceover",
+      "speaker": "narrator",
+      "pause": 0.6,
+      "see": "The creature backs fully through the opening and faces the darkness beyond.",
+      "how": [
+        "action"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [],
+          "subject": "hub lamps",
+          "camera": "front",
+          "frame": "medium",
+          "does": "The creature backs through the same real opening, folding its petals to clear the sides.",
+          "has": [
+            {
+              "thing": "hub lamps",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        },
+        {
+          "on": "facing",
+          "who": [],
+          "subject": "hub lamps",
+          "camera": "front",
+          "frame": "face",
+          "does": "Once inside, the creature turns toward the dark room beyond the doorway.",
+          "has": [
+            {
+              "thing": "hub lamps",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        }
+      ],
+      "take": false
+    },
+    {
+      "line": "Jax ran to the lever and pulled.",
+      "scene": "story",
+      "style": "town",
+      "place": "the schoolyard and town",
+      "mode": "voiceover",
+      "speaker": "narrator",
+      "pause": 0.65,
+      "see": "Jax reaches the lever, grips it with his connected real hand and pulls it down.",
+      "how": [
+        "action"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [],
+          "subject": "hub cutoff",
+          "camera": "left",
+          "frame": "medium",
+          "does": "Jax finishes his short run to the cutoff, plants his feet and grips the lever.",
+          "has": [
+            {
+              "thing": "hub cutoff",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        },
+        {
+          "on": "lever",
+          "who": [],
+          "subject": "hub lever action",
+          "camera": "right",
+          "frame": "face",
+          "does": "His actual hand stays against the handle through the complete downward lever arc.",
+          "has": [
+            {
+              "thing": "hub lever action",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        }
+      ],
+      "take": false,
+      "sfx": [
+        {
+          "sound": "click",
+          "at": 1.921,
+          "gain": -3
+        }
+      ]
+    },
+    {
+      "line": "The lamps died. The wall sealed.",
+      "scene": "story",
+      "style": "town",
+      "place": "the schoolyard and town",
+      "mode": "voiceover",
+      "speaker": "narrator",
+      "pause": 0.6,
+      "see": "The last lamp goes dark and the school wall closes behind the creature.",
+      "how": [
+        "result"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [],
+          "subject": "hub lamp c",
+          "camera": "left",
+          "frame": "medium",
+          "does": "The last unbroken red lamp goes dark after the cutoff is pulled.",
+          "has": [
+            {
+              "thing": "hub lamp c",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        },
+        {
+          "on": "wall",
+          "who": [],
+          "subject": "hub lamps",
+          "camera": "front",
+          "frame": "wide",
+          "does": "The wall closes only after the whole creature has returned inside.",
+          "has": [
+            {
+              "thing": "hub lamps",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        }
+      ],
+      "take": false,
+      "sfx": [
+        {
+          "sound": "thud",
+          "at": 1.507,
+          "gain": -5
+        }
+      ]
+    },
+    {
+      "line": "Those blinks weren't the monster arriving.",
+      "scene": "story",
+      "style": "town",
+      "place": "the schoolyard and town",
+      "mode": "voiceover",
+      "speaker": "narrator",
+      "pause": 0.4,
+      "see": "Jax looks from the crushed lamps to the sealed wall, realizing their purpose.",
+      "how": [
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [],
+          "subject": "hub jax face",
+          "camera": "left",
+          "frame": "face",
+          "does": "Jax looks from the broken lamps to the sealed wall as he understands the warning.",
+          "has": [
+            {
+              "thing": "hub jax face",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        },
+        {
+          "on": "monster",
+          "who": [],
+          "subject": "hub lamps",
+          "camera": "front",
+          "frame": "medium",
+          "does": "Two crushed housings and the dark third bulb remain as physical evidence.",
+          "has": [
+            {
+              "thing": "hub lamps",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        }
+      ],
+      "take": false
+    },
+    {
+      "line": "They were the monster trying to keep something out.",
+      "scene": "story",
+      "style": "town",
+      "place": "the schoolyard and town",
+      "mode": "voiceover",
+      "speaker": "narrator",
+      "see": "The final view recalls the first warning lights, with the wall sealed and Jax safe.",
+      "how": [
+        "hold"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [],
+          "subject": "hub lamps",
+          "camera": "front",
+          "frame": "medium",
+          "does": "The same school wall is sealed; two broken lamps remain in the foreground and Jax is safe beside the cutoff.",
+          "has": [
+            {
+              "thing": "hub lamps",
+              "key": "three-blinks-yard",
+              "owner": "jax",
+              "at": [
+                0,
+                0
+              ],
+              "facing": 0,
+              "hold": false
+            }
+          ]
+        }
+      ],
+      "take": false,
+      "holds": 1
+    }
+  ],
+  "production": {
+    "creatureApproved": true,
+    "ownedNativeActors": [
+      "jax",
+      "baker sam"
+    ],
+    "timingSource": "forced-alignment",
+    "eventCues": {
+      "warningStart": 0.9,
+      "hideStart": 2.1,
+      "hideEnd": 2.945,
+      "radioBlinkStart": 9.184,
+      "radioWarnStart": 11.917,
+      "redStart": 14.542,
+      "portalOpenStart": 15.548,
+      "portalOpenEnd": 17.1,
+      "emergeStart": 16.9,
+      "emergeEnd": 19.8,
+      "jaxBackStart": 20.037,
+      "jaxBackEnd": 20.95,
+      "lampAStart": 20.35,
+      "lampAHit": 21.7,
+      "lampBStart": 23.1,
+      "lampBHit": 24.415,
+      "traceStart": 26.345,
+      "traceEnd": 28.7,
+      "retreatStart": 29.244,
+      "retreatEnd": 31.85,
+      "jaxRunStart": 31.9,
+      "jaxRunEnd": 33.12,
+      "graspStart": 33.15,
+      "graspEnd": 33.55,
+      "pullStart": 33.58,
+      "pullEnd": 34.4,
+      "sealStart": 35.25,
+      "sealEnd": 36.16
+    },
+    "warningCues": {
+      "warningStart": 0.9,
+      "lockStart": 3.005,
+      "lockEnd": 3.565,
+      "shutterStart": 3.805,
+      "shutterEnd": 4.405,
+      "duckStart": 4.705,
+      "duckEnd": 5.425
+    }
+  },
+  "sfx": false
+}

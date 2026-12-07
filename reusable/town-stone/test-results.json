@@ -1,0 +1,55 @@
+{
+  "cwd": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone",
+  "nodeVersion": "v26.13.1",
+  "runsPerSuite": 1,
+  "environment": {
+    "NODE_OPTIONS": "",
+    "removed": ["FK_RUNTIME", "FK_BASE", "JAX_CONTACT_CALIBRATE"]
+  },
+  "reports": [
+    {
+      "file": "component-tests/stone-stage.test.mjs",
+      "expectedTests": 33,
+      "startedAt": "2026-12-06T15:11:38.493Z",
+      "finishedAt": "2026-12-06T15:11:47.508Z",
+      "executable": "C:\\Program Files\\nodejs\\node.exe",
+      "args": ["--preserve-symlinks", "--test", "--test-reporter=tap", "component-tests/stone-stage.test.mjs"],
+      "exitCode": 0,
+      "signal": null,
+      "summary": {
+        "tests": 33,
+        "suites": 0,
+        "pass": 33,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 8881.7392,
+      "error": null,
+      "stderr": ""
+    },
+    {
+      "file": "component-tests/jax-contact.test.mjs",
+      "expectedTests": 23,
+      "startedAt": "2026-12-06T15:11:47.508Z",
+      "finishedAt": "2026-12-06T15:12:07.877Z",
+      "executable": "C:\\Program Files\\nodejs\\node.exe",
+      "args": ["--preserve-symlinks", "--test", "--test-reporter=tap", "component-tests/jax-contact.test.mjs"],
+      "exitCode": 0,
+      "signal": null,
+      "summary": {
+        "tests": 23,
+        "suites": 0,
+        "pass": 23,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "durationMs": 20295.994,
+      "error": null,
+      "stderr": ""
+    }
+  ]
+}

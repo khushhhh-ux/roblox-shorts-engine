@@ -1,0 +1,28 @@
+{
+  "rows": [
+    {
+      "beat": 4,
+      "start": 7.018,
+      "words": {
+        "nudged": { "start": 7.878 }
+      }
+    },
+    {
+      "beat": 15,
+      "words": {
+        "pedal": { "start": 22.314 }
+      }
+    },
+    {
+      "beat": 17,
+      "words": {
+        "pressed": { "start": 24.326 },
+        "pushed": { "start": 24.966 }
+      }
+    },
+    {
+      "beat": 18,
+      "end": 26.601
+    }
+  ]
+}

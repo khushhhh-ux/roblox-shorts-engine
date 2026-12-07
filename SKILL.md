@@ -11,6 +11,16 @@ This skill is complete on its own: it sets up everything it needs, it does the v
 
 The person only makes choices. You run every command and write every file. Explain in plain words, never show code unless asked. Never ask the person to paste a key into the chat.
 
+## Installed production handoff
+
+The user installed the Dravo V1 handoff on 2026-12-06. Before new story production, read `AGENTS.md`, `production-handoff/dravo-v1/AGENTS.md`, `production-handoff/dravo-v1/Production-Guide.md`, `production-handoff/dravo-v1/Workspace-Preferences.md`, `production-handoff/dravo-v1/Reference-Index.md`, and `production-handoff/README.md`. The original pack includes eight cast-roster sheets, one expression sheet, five production examples, and four art-direction references. Their paths are relative to `production-handoff/dravo-v1/`.
+
+Follow the current user brief first, then the handoff's specific directing and continuity requirements alongside the saved preferences below. Use the existing roster when requested and keep its visual identity, even where a generic example below suggests inventing a new cast. Treat the images as references; matching 3D models and engine presets are not automatically installed with them. Follow requested scene approval checkpoints without starting a story during a setup or maintenance request.
+
+For new stories using this handoff, read `template/DIRECTING.md` and use `"directed": true` with its structured blocking, camera, actions, and facial directions. In directed mode, `does` is a note and supported structured fields drive the action. Keep shot `talk` absent during voiceover; use `"talk": "<cast name>"` only during that visible character's actual dialogue, splitting shots at speech boundaries. The handoff's explicit voiceover and casting directions take priority over the generic inferred-mode descriptions below. Preserve the seven-part story formula, slightly slower future narration, motion/contact fixes, accepted projects, and existing asset-download approval limits.
+
+Before invoking the planner, check that required room-furniture and prop models are local: directed mode does not prevent automatic model downloads. Follow `AGENTS.md` for download approval, visible handoff contact, static-mouth expression checks, and the known conflict between the saved twist ending and generic engagement-question validation.
+
 ## This user's default story formula
 
 The user requested on 2026-12-05 that every newly written story use the seven-part formula in `story-formula.md`: rule, world, odd one out, escalation, discovery, clever move, twist. Read that file before drafting a new story. This preference takes priority over the default genre, alternative story shapes, and additional plot requirements elsewhere in this skill. A later explicit request can change the format. Preserve any script the user supplies verbatim unless they authorize edits.
@@ -26,6 +36,8 @@ The user subsequently approved downloading and setting up **Kenney City Kit Subu
 The user reported on 2026-12-05 that moving hands in the accepted video travel too far from the body. For future work, prioritize visibly connected shoulders, real hands and stable prop grips through the entire action, with restrained task-specific motion and a readable settle. Read `motion-quality.md` before authoring hand/prop motion: it describes the verified Classic shoulder improvement, explicit hand sockets, the optional attachment helper and remaining limitations. Automatic attachment paths and custom floating pencil sleeves have not been migrated. Preserve the accepted production and supplied designs.
 
 When the person asks to improve or train the skill, review its instructions and engine as a maintenance task. Do not start the new-story flow or replace their current project. Read `reference-quality.md` for the tower, nested-town and upside-down-town reels supplied by the person: it records observed frames, scene-specific lighting treatments, the latest comparison with Drawing Town, and review limits. Follow its comparison loop. The latest priorities are connected hand/prop contact, visible eyes and expressions, readable action and final reveals, environment depth, and the user's slightly slower future narration preference. Inspect any existing working copy for customizations before applying a targeted patch; matching VERSION files alone do not establish that the files match. Engine changes are appropriate for this maintenance task when they fix a demonstrated limitation; preserve the frame checks and verify the behavior. Normal video production still follows the flow and engine restrictions below.
+
+Reusable production implementations are indexed in `reusable/README.md`: stone stage/cart and contact choreography, Three Blinks red lamps, stars, portal and creature motion, offline planner guards, and audio-remux techniques. Read the selected bundle's prerequisites and limits before adapting its components into a configured project. Preserve local imports and contact checks, recalibrate story-specific timing, and review the resulting motion. These bundles are source examples; their documentation identifies external dependencies and unfinished tools.
 
 ## Storage and cleanup after completed videos
 
@@ -165,7 +177,7 @@ A complete worked example: `template/scenes/example-comedy.plan.json` (every lin
 
 **Every shot is one visible action from its line.** The most-viewed shorts never show someone standing and talking: about every second there is a cut, and the new shot shows the line's own verb (she knocks, he holds up a sign, dad lifts the house, the husband peeks out the window) while the other person reacts. Write each `does` with the verb the engine acts out: walks to / runs to / storms off / leaves, knocks, yells, argues, carries, holds up, lifts, peeks / looks out, jumps, recoils / steps back, points, laughs, cries, cheers, shrugs, facepalms, stomps, claps, waves, dances, faints, trips, hides, sits / eats / cooks / sleeps / works (with the room's furniture). Never "stands", "talks", "nods at the camera". A gesture the engine lacks: add it in `"moves"` (Extras).
 
-**Sound and lip-sync are automatic.** The narrator's mouth follows the voice whenever they are on screen (the cast member named `me`, or set `"narrator": "<name>"` in story.json); a quoted line moves the quoted person's mouth. Every story moment gets its sound from the shot's `does` (boom/crash/slam/falls/faints → a hit, appears/vanishes → a pop, a shocked close-up → an accent). To ask for a sound yourself, put `"sfx": "hit"` on a shot (whoosh, whoosh2, swoosh, click, tick, pop, ting, camera, snap, break, hit, drop).
+**Sound and lip-sync follow the directing mode.** For new handoff-based stories, use directed mode: mouths stay still during voiceover, and a shot's `"talk": "<name>"` selects the visible dialogue speaker. Use shot `sfx` for requested action sounds. The older inferred mode can automatically animate the narrator's mouth, infer a quoted speaker, and derive sound effects from `does`; do not rely on that behavior for the installed handoff. Supported shot sounds include whoosh, whoosh2, swoosh, click, tick, pop, ting, camera, snap, break, hit, and drop. Review actual mouth movement and the final mix.
 
 ### Extras: when the engine doesn't have it
 
@@ -292,6 +304,7 @@ file is in the Discord (#free-skills). With an ElevenLabs plan that allows Insta
 
 ## Files
 
+- `AGENTS.md` and `production-handoff/README.md`: installed Dravo V1 directing instructions, original documents, reference-image locations, and integration with saved preferences and directed mode.
 - `playbook.md`: how the most-viewed shorts are directed (faces, poses, framing per kind of line, places, pace). Read it before planning shots.
 - `script.md`: how to write the story (seven shapes; F, family comedy, is the default; G is the chant trend). `examples.md`: finished scripts.
 - `town-story.md`, `town-story-examples.md`: the town-rule story method ("In this town…"), built in: no second skill to install.

@@ -1,0 +1,68 @@
+{
+  "version": 3,
+  "status": "v3 verified: 23 tests pass, 0 failures, 0 skipped; real corner bars measured; native contact and binding-only 50-degree head look pass within documented zero-rotation bounds",
+  "character": "drawing-town-jax",
+  "body": "normal",
+  "scale": 1,
+  "skinKeep": true,
+  "stageCoordinates": "Component-local; add component at:[x,z] within the place and let native blocking add the place origin exactly once. Component facing and actual place turn must both be numeric 0. Nonzero declared facing/placeTurn is rejected; a transform applied externally cannot be discovered by this pure sampler.",
+  "stage": {
+    "pedalHinge": [4.22, 0.38, 2.27],
+    "jaxBlocking": { "at": [5.25, 3.61], "pose": "stand", "facing": -90 },
+    "requiredRealPushBar": { "center": [4.655, 2.2, 2.11], "size": [0.16, 0.2, 0.7] },
+    "realPushBarStatus": "present and independently measured",
+    "contactExampleBrake0": { "legR": [48.58747, 0], "heelWorld": [4.09498, 0.3867, 2.65492] },
+    "contactExampleBrake1": { "legR": [36.23465, 0], "heelWorld": [4.42741, 0.22563, 2.62267] },
+    "poseSeam": "Sampler adds 0.08 degrees for a tested surface gap below 0.004 studs; examples above are exact zero-gap measurements."
+  },
+  "delivery": {
+    "pedalHinge": [4.62, 0.38, 1.97],
+    "jaxBlocking": { "at": [5.65, 3.31], "pose": "stand", "facing": -90 },
+    "requiredRealPushBar": { "center": [5.055, 2.2, 1.81], "size": [0.16, 0.2, 0.7] },
+    "realPushBarStatus": "present and independently measured",
+    "remoteHandleLimit": "The original left-end handle remains an invalid contact anchor for this positive-X brake-corner standing plan. The real measured right-corner bar supplies the verified push contact."
+  },
+  "physicalLimits": {
+    "uprightRestGripY": 2.15,
+    "deckTopY": 0.68,
+    "lowEdgeProofScope": "For this fixed-root, zero-drop standing plan with torso lean bounded to +/-18 degrees, actual arm geometry gives a conservative minimum hand-surface Y above 1.7: over 1.0 stud above the deck. Deep kneeling/crouching with different blocking is NOT proved impossible and remains untested.",
+    "supportFoot": "actual left sole remains at floor and fixed in X/Z",
+    "workingHeel": "actual rounded legR shoe triangles; rear local Z is negative",
+    "workingHeelSettleDegrees": 26,
+    "workingHeelSettle": "After release the working heel settles to 26 degrees, poised less than 0.02 studs above the floor; it does not plant flat. Native direct.done would raise the whole actor during the intermediate 6..20-degree sole sweep. The left sole stays planted; put the working foot flat only at a separately verified later cut.",
+    "nativeActNote": "Native playAuthored marks a leg angle over 25 degrees airborne; tests must independently prove the other foot stays planted. Never set flags or collision allowances to force a pass.",
+    "noFakeAnchor": "Required bars are not considered present until tests find and measure their actual meshes."
+  },
+  "cues": {
+    "cart": { "start": 7.018, "press": 7.138, "pressEnd": 7.518, "heelRelease": 7.558, "heelClear": 7.778, "handReach": 7.658, "handContact": 7.858, "push": 7.878, "handRelease": 8.158, "handClear": 8.258, "end": 8.266, "travelEnd": 8.778, "footSettle": 8.388, "footDown": 8.728 },
+    "square": { "start": 21.294, "heelReach": 22.014, "heelContact": 22.314, "tapEnd": 22.494, "sameBrake": 23.347, "pressBeat": 24.166, "press": 24.326, "pressEnd": 24.606, "heelRelease": 24.686, "heelClear": 24.906, "handReach": 24.666, "handContact": 24.946, "push": 24.966, "handRelease": 25.4, "handClear": 25.56, "rollBeat": 25.649, "end": 26.601, "travelEnd": 26.601, "footSettle": 25.6, "footDown": 26.1 }
+  },
+  "integration": {
+    "sampler": "contactPlan(globalTime, {sequence:'heel'|'square'|'cart', handSurface:{measured:true,center,size}})",
+    "keys": "contactKeys(absoluteShotStart, absoluteShotEnd, options) returns supported sequence steps t/pose/drop/slide/ease on the GLOBAL 30-fps frame grid plus exact cue and endpoint samples; t is relative to the supplied absolute shot start. Install only through story raw sequences/act.",
+    "shotBoundary": "Read-only inspection confirms native direct.js d.cut subtracts 0.06 seconds from word cut times. The main binding must supply actual native shot boundaries; this helper does not subtract again or rewrite the binding.",
+    "componentChannels": "contactComponentOptions(absoluteShotStart,{sequence}) returns native global-clock brake/leafReveal/travel options for the has entry.",
+    "componentFacingDegrees": 0,
+    "placeTurnDegrees": 0,
+    "orientation": "Only component facing:0 and actual place turn:0 are supported. Optional sampler placeTurn is a declaration guard, not a transform. Nonzero declared rotations fail closed. Native world-axis box checks produce a real deck CLIP for the 20-degree cart regression; it is retained as an unsupported-case assertion, not skipped or suppressed.",
+    "headLook": "The binding may override compiled key pose.head to [0,50,0]; the sampler remains [0,0,0]. Native object-camera correction/contact coverage tests -35/0/+35 degrees. This does not establish actual directed-shot READ framing or face readability.",
+    "travel": "Negative local X, total -1.2; stationary Jax makes a small initial push, releases, then the stage coasts. Never slide planted feet to follow it.",
+    "test": "node --preserve-symlinks --test component-tests/jax-contact.test.mjs"
+  },
+  "verification": {
+    "date": "2026-12-06",
+    "status": "passed",
+    "tests": 23,
+    "passed": 23,
+    "failed": 0,
+    "skipped": 0,
+    "baseline": { "tests": 19, "passed": 18, "failed": 1, "skipped": 0, "failure": "20-degree cart place rotation reports CLIP: jax passes through the stone stage deck" },
+    "headLookDegrees": 50,
+    "objectCameraDegrees": [-35, 0, 35],
+    "heelSurfaceGapStuds": { "minimum": -0.0002, "maximumExclusive": 0.004 },
+    "fistSurfaceGapStuds": { "minimum": -0.0002, "maximumExclusive": 0.006 },
+    "coverage": ["Actual saved Jax geometry, grip hierarchy and body limits", "Independent actual triangle/pedal and fist/bar contact", "Real corner rails, posts, deck support and geometry-drift rejection", "Translated place origins at zero rotation", "Explicit unsupported rotation rejection and retained native 20-degree deck CLIP", "Global-frame raw keys, real native direct.done correction and sequential/permuted seeking", "Binding-only 50-degree head look with unchanged root, working limbs, support sole and bar transforms", "Floor, deck, displaced-hand and remote-handle negative controls"],
+    "reviewScope": "Offline geometry and native correction tests only; no renderer, planner, voice, network, encoded-motion or audio review. Object-shot allowEmpty/camFree matches the native object-camera path; actual directed-shot READ errors must be checked by main's production stills."
+  },
+  "remaining": "Main must regenerate production sequences from the v3 global-frame grid using actual native cut boundaries, apply any compiled-key head look, and review actual stills, directed framing, smoothing, encoded motion and final audio. Keep every component facing and place turn at 0; nonzero rotations require separate calibration and native verification. The working heel ends poised at 26 degrees, not flat. Other bodies, scales, travel distances, bar geometry, deep kneeling and remote-handle blocking remain unsupported or unverified."
+}

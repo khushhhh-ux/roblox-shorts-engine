@@ -1,0 +1,295 @@
+{
+  "savedAt": "2026-12-07T16:07:10.500Z",
+  "sourceProject": "story-work/2026-12-06-three-blinks",
+  "files": [
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/creature-studio.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/creature-studio.js",
+      "bytes": 1733,
+      "sha256": "8d9fde12cb5a35599472814f88081c702fd2080999bce8e7b15de7316a1509ab"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/hub-bench.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/hub-bench.js",
+      "bytes": 82,
+      "sha256": "bfa653eef136c94b4b0b6ee29ba5fb22326579a3d613603d88a0a19dbfc034aa"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/hub-cable-junction.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/hub-cable-junction.js",
+      "bytes": 91,
+      "sha256": "871901a7866e3539d8e5a2d4fc0aba4a5059421b68f29ecaab3acd3918a6ed08"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/hub-cable.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/hub-cable.js",
+      "bytes": 82,
+      "sha256": "b651a0f4525d52c1154f70c2a0f05846efe096cdccca209fa89a3ada5d57e66a"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/hub-creature-head.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/hub-creature-head.js",
+      "bytes": 90,
+      "sha256": "c69d08c23893b0a7b782a01b8eaa523ba9a1063107eb6df9e0f511576a54459e"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/hub-creature.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/hub-creature.js",
+      "bytes": 85,
+      "sha256": "4a9b68dcf88dc3ce988b3a46885905cb0d8e989675063d9df24670d54edbe2c6"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/hub-cutoff.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/hub-cutoff.js",
+      "bytes": 83,
+      "sha256": "cfbc7a5ea3ea339058cdf70471c81e106fc8cdf6eeb860f31eb637799a96ca9e"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/hub-jax-face.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/hub-jax-face.js",
+      "bytes": 85,
+      "sha256": "c1129f6ae54590158e365651e550e04e6c4d23b58f7a88f87399249098204095"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/hub-jax.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/hub-jax.js",
+      "bytes": 80,
+      "sha256": "d6c8b7f4a4906d07af88cfab6d238702059baf341485e6ff3bfaa96c70fe7bf0"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/hub-lamp-a.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/hub-lamp-a.js",
+      "bytes": 83,
+      "sha256": "21320cba2ad94e8b813869526261ffeded461df018056e9dc736d4aebf65874c"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/hub-lamp-b.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/hub-lamp-b.js",
+      "bytes": 83,
+      "sha256": "a05eee695245a7fa2b52089e715aa37700f55559d434bb6c1ea5c564757e46ee"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/hub-lamp-c.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/hub-lamp-c.js",
+      "bytes": 83,
+      "sha256": "060dda7468749bc4979433664fde63e75ec7b8e01916c00710a173bac516b6fe"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/hub-lamps.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/hub-lamps.js",
+      "bytes": 82,
+      "sha256": "40a5407dbed9aba6beb008409609f0be86835bd60b4eaace7169972a35d14e30"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/hub-lever-action.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/hub-lever-action.js",
+      "bytes": 89,
+      "sha256": "ee26f078c713a5770fb9dab4d990ffdc7aacf43e26792cb40bf1108f42575ca0"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/hub-lever.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/hub-lever.js",
+      "bytes": 82,
+      "sha256": "ba4cfbd955877d6cbe63f546269d534ccca5e8e0d5dcf8c6fba99eb693f9cd61"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/hub-portal.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/hub-portal.js",
+      "bytes": 83,
+      "sha256": "56892111f9418068e397de9ed522bad08d575c1b3a38b6fe3a88e3a58c0473e1"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/hub-radio-action.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/hub-radio-action.js",
+      "bytes": 89,
+      "sha256": "fd0c7933ef2b0b28cd0913e0944f8aa546da27c1f9ad17b20901927ff7e69d87"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/hub-radio-knob.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/hub-radio-knob.js",
+      "bytes": 87,
+      "sha256": "57115c4ab5138119a9a06f4fb7d17db977710f19ad647121d4bacd72e725e81f"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/hub-radio.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/hub-radio.js",
+      "bytes": 82,
+      "sha256": "1ca90399c6e1a37dba713340fda91e2a3d2128e49653866d3614d92a676d1ed6"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/hub-yard.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/hub-yard.js",
+      "bytes": 81,
+      "sha256": "162fda1381f8a2518439a819d58765edad986c48b05c4dc3c5282f4466d3c6fe"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/rule-hook.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/rule-hook.js",
+      "bytes": 689,
+      "sha256": "d920f27db4ff9076c6436f6f8687010321959f69fb2d4f379ad2f85832c15263"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/schoolyard-hub.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/schoolyard-hub.js",
+      "bytes": 28454,
+      "sha256": "bad4a899ecc13b83f5b30ed82bd7eff55258a5b43fc098b38886defdc1bf1818"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/shared/creature-story-motion.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/shared/creature-story-motion.js",
+      "bytes": 17526,
+      "sha256": "4f6cd03e13268b14d7e61e57ff4ef157afb692870df35ca34b09bd400ec26fa7"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/shared/creature-story-motion.test.mjs",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/shared/creature-story-motion.test.mjs",
+      "bytes": 4513,
+      "sha256": "882568cc98a922c5f55779656b15c0412b4d9b21696481d484915549196fd655"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/shared/hub-geometry.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/shared/hub-geometry.js",
+      "bytes": 3953,
+      "sha256": "a82f7138a8e4d176617e3ffaf5cbe6c9c510a48ae59b2c9f2dda155e6dc784d5"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/shared/hub-timeline.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/shared/hub-timeline.js",
+      "bytes": 6820,
+      "sha256": "10edcc785e85e0d449cce43357433231e0cc514ef43e268700e381daa05bad82"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/shared/hub-verify.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/shared/hub-verify.js",
+      "bytes": 7847,
+      "sha256": "d1307cc248a379759c0ede83504ec51fc5859e375d8b6b45dc9f719a952115b2"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/shared/night-sky.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/shared/night-sky.js",
+      "bytes": 2990,
+      "sha256": "60f86f9538d8bc0d1c3df6588edd8882215d0afa03949002acd74ac8392f8c36"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/shared/portal-light.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/shared/portal-light.js",
+      "bytes": 2803,
+      "sha256": "3235818c425119336da9905f3b9502d44b849d04639f5e2731254a07aee0b449"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/shared/town-architecture.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/shared/town-architecture.js",
+      "bytes": 8292,
+      "sha256": "f4dcebcda8f2246503c61c8f04b07249355e0bff60711e3498613ad0bdfb5fc2"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/shared/town-primitives.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/shared/town-primitives.js",
+      "bytes": 9177,
+      "sha256": "c7b8fa1044c135690796724becfd30353c1ac0aaf73e15fce21623e31186d5a1"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/shared/town-streets.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/shared/town-streets.js",
+      "bytes": 8401,
+      "sha256": "1583eca0dd724afa5b7073336cd1f9c563079e24d0ef51929262f5f8fa87cbe4"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/static-bloom-head.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/static-bloom-head.js",
+      "bytes": 326,
+      "sha256": "972e13a13d65c9848a52eacac4a522e178e29d274ef511beb7df741600955519"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/static-bloom.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/static-bloom.js",
+      "bytes": 26260,
+      "sha256": "c23bdd458ccff1dcff0676759d35e6a89cb83d2a58331ac99e01132b2320627a"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/three-blinks-town.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/three-blinks-town.js",
+      "bytes": 5004,
+      "sha256": "573bc822cf8aafcc2f8e774db820dce467d6e01617ab06ac4fb4c124f7b28d1f"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/town-warning.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/town-warning.js",
+      "bytes": 18437,
+      "sha256": "1160c24a2b87fbb72b72f4eedbb9624bcd098c1c0e890b0b00d90a30dc39cbff"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/warning-door.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/warning-door.js",
+      "bytes": 87,
+      "sha256": "a692277201a9f86e24b58ff90bc471959183e2442fae80180ee60184388e5c03"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/warning-shopkeeper.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/warning-shopkeeper.js",
+      "bytes": 93,
+      "sha256": "afc95225f9e07c57ad7435c32a9db71276caffd56e1fc2eff085cdbe2c866c36"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/warning-shutter.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/warning-shutter.js",
+      "bytes": 90,
+      "sha256": "030369251e3449feb98d0f47a51a012f75fe7c7f3b0926011a194fa560175975"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/custom/warning-town.js",
+      "retained": "roblox-shorts/reusable/three-blinks/custom/warning-town.js",
+      "bytes": 87,
+      "sha256": "a3af8811abc77310efe5bcf5e30af4598047b44f4a6b7e8abefdb4475e40d5e2"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/story.json",
+      "retained": "roblox-shorts/reusable/three-blinks/example-story.json",
+      "bytes": 30651,
+      "sha256": "2b7cb000235c9a806a82482ce85b8757baead60756b55b9f5956502f831b48ea"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/out/directed-cues.json",
+      "retained": "roblox-shorts/reusable/three-blinks/fixtures/directed-cues.json",
+      "bytes": 2975,
+      "sha256": "76025ab66f7e0934aca4188303621694ddbcda7bac665cc4d8c653b46af615c1"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/direct-production.mjs",
+      "retained": "roblox-shorts/reusable/three-blinks/tools/direct-production.mjs",
+      "bytes": 10302,
+      "sha256": "2a3c1ef59cec1057a4a3133ec3e0652cd15e5338a33f84e5c827ac6bc369d7b9"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/reassemble-narration.mjs",
+      "retained": "roblox-shorts/reusable/three-blinks/tools/reassemble-narration.mjs",
+      "bytes": 13025,
+      "sha256": "b00b32402722332ce0b9b5923eedbc77ca5ed342bfa2458b3b0685006e9faa69"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/verify-audio-coverage.mjs",
+      "retained": "roblox-shorts/reusable/three-blinks/tools/verify-audio-coverage.mjs",
+      "bytes": 4583,
+      "sha256": "da8e653a9c0bb04ad8b596d09d466623533af50c94c986ada53b7040d08eb33a"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/make-captions.mjs",
+      "retained": "roblox-shorts/reusable/three-blinks/tools/make-captions.mjs",
+      "bytes": 8861,
+      "sha256": "d7491ca9d1688d237cec2533451d4705cee2f714b7da6dd26dc26648dbf25ccb"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/design-review/creature-concept-sheet.jpg",
+      "retained": "roblox-shorts/reusable/three-blinks/references/approved-creature-concept-sheet.jpg",
+      "bytes": 117966,
+      "sha256": "bd73a76ceca21db1111578bd4f821042fa1369737dd2dd0d0366ac658e1b7007"
+    },
+    {
+      "source": "story-work/2026-12-06-three-blinks/animation-revision/verify-motion.mjs",
+      "retained": "roblox-shorts/reusable/three-blinks/tools/animation-verify-motion.mjs",
+      "bytes": 30748,
+      "sha256": "4fc4e350f86fd982a97ca97274e6d490d82e4186a07cb03377ee10a8aad0aa95",
+      "note": "Created concurrently after the main cleanup. Preserved as unfinished source only; expected revision-baseline fixtures are no longer present. No validation result is claimed."
+    }
+  ]
+}

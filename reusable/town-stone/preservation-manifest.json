@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Bounded preservation of reusable source before accepted-production cleanup",
+  "sourceProject": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short",
+  "manifestPath": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\preservation-manifest.json",
+  "selfHashPolicy": "The manifest excludes itself from the regular-file hash inventory to avoid a circular hash. Its SHA256 is reported separately at handoff.",
+  "preservedDirectories": [
+    "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone",
+    "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\offline-runtime",
+    "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\audio-remux"
+  ],
+  "inventory": {
+    "hashedRegularFilesExcludingManifest": 38,
+    "hashedRegularFileBytesExcludingManifest": 247192,
+    "exactSourceCopies": 29,
+    "adaptedExistingTests": 1,
+    "newDocumentationFixturesMetadataAndReceipts": 8,
+    "uniqueCustomFiles": 16,
+    "junctionsExcludedFromTraversal": 2,
+    "fullEngineCopies": 0,
+    "dependencyTreeCopies": 0,
+    "mediaOrNarrationCopies": 0
+  },
+  "preservationChecks": {
+    "allCopyDestinationsPreflightedBeforeCopy": true,
+    "differingExistingFilesRefused": true,
+    "copyCreationExclusive": true,
+    "existingDestinationAncestorsCheckedForReparsePoints": true,
+    "exactCopiesHashMatchedOriginalsAfterTests": true,
+    "adaptedContactTestMatchesOriginalWithOnlyTwoPathReplacements": true,
+    "originalSourceFilesModified": false,
+    "sharedTargetsModified": false,
+    "credentialsReadOrCopied": false,
+    "savedLooksModifiedOrCopied": false,
+    "automaticTemplateRegistration": false,
+    "rendererPlannerVoiceDownloadsInstallsGitInvoked": false,
+    "offlineTemplatesAndAudioHelpersExecuted": false
+  },
+  "testAdaptations": [
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\component-tests\\jax-contact.test.mjs",
+      "originalPath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\component-tests\\jax-contact.test.mjs",
+      "originalSha256": "97703500656ff76b77f3ce27959f9fe00a50067347a5548ca5268fd21ba2c3b1",
+      "adaptedSha256": "8a61302640fef412eb1e3b2fee74234e73313cd5088cc362729d2c68a9a347cb",
+      "pathReplacements": [
+        { "from": "path.join(project, 'story.json')", "to": "path.join(project, 'fixtures/cast.json')" },
+        { "from": "path.join(project, 'out/cue-sheet.json')", "to": "path.join(project, 'fixtures/contact-cues.json')" }
+      ],
+      "moduleImportChanges": [],
+      "assertionChanges": [],
+      "otherTextOrNewlineChanges": false,
+      "productionStoryAndCueSheetReadsRemoved": true
+    }
+  ],
+  "fixtureProvenance": [
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\fixtures\\cast.json",
+      "sha256": "d659b086aa5cb3b710549762e72c80b684e5a4df54cd5f01ad150ef45110eacc",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\story.json",
+      "sourceSha256": "36bc87467ab072f4a115c05bcc5ea0b8e7e55621e4b3b06ad828699632496577",
+      "extraction": "Only cast[name=jax].name and .character, in a cast array; no production scene or narration data."
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\fixtures\\contact-cues.json",
+      "sha256": "df08fee0cb60c2e5fdf60a5d4e3abd491f6fb60cd11a8b5687ecffe478d1c8ce",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\out\\cue-sheet.json",
+      "sourceSha256": "04db68c4138f64f80a8395ae44e99b7d59b834cc2cd2e8bef760b032a5ff5cb6",
+      "extraction": "Only row beat IDs and fields consumed by the existing test: beat 4 start and words.nudged.start; beat 15 words.pedal.start; beat 17 words.pressed.start and words.pushed.start; beat 18 end."
+    }
+  ],
+  "tests": {
+    "receiptPath": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\test-results.json",
+    "receiptSha256": "0ccc71b353a518c3bd85fff94a1d90f8451ed0384bab90ba167e74a4ca495fae",
+    "nodeVersion": "v26.13.1",
+    "runsPerSuite": 1,
+    "stage": { "tests": 33, "passed": 33, "failed": 0, "skipped": 0, "cancelled": 0, "exitCode": 0 },
+    "contact": { "tests": 23, "passed": 23, "failed": 0, "skipped": 0, "cancelled": 0, "exitCode": 0 },
+    "scope": "Existing native geometry, material and contact suites only. No renderer, planner, voice, network, encoded-motion or audio review."
+  },
+  "junctions": [
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\lib",
+      "linkType": "Junction",
+      "target": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\template\\lib",
+      "policy": "Shared input only; read-only by policy, not enforced by Windows; never follow during recursive cleanup, deletion, formatting, installation or staging."
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\node_modules",
+      "linkType": "Junction",
+      "target": "C:\\Users\\HP\\Documents\\roblox skills\\motion-work\\dependencies\\node_modules",
+      "policy": "Shared input only; read-only by policy, not enforced by Windows; never follow during recursive cleanup, deletion, formatting, installation or staging."
+    }
+  ],
+  "externalDependencies": [
+    { "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\template\\lib", "use": "Current native Classic/core/check/facepair/identity, animation/direct/directing code and their existing imports. Shared input through the lib junction." },
+    { "path": "C:\\Users\\HP\\Documents\\roblox skills\\motion-work\\dependencies\\node_modules", "use": "Existing Three.js package including OBB and RoundedBoxGeometry. Shared input through the node_modules junction; no dependency copying or installation." },
+    { "path": "C:\\Users\\HP\\.config\\roblox-shorts\\characters\\drawing-town-sol.json", "use": "Existing saved Milo look read by the unchanged stage tests. Not modified or copied." },
+    { "path": "C:\\Users\\HP\\.config\\roblox-shorts\\characters\\drawing-town-jax.json", "use": "Existing saved Jax look read by the contact tests. Not modified or copied." },
+    { "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\template\\fonts", "use": "Existing Montserrat fonts for eventual browser rendering; no font copies or junctions added. Geometry suites use inert canvases." }
+  ],
+  "libraryStatus": {
+    "townStone": "Source library with its existing geometry suites verified. The contract retains calibrated normal-body scale-1, zero-rotation, 30-fps, measured-bar and negative-1.2-local-X-travel limitations; production cue times are not generalized.",
+    "offlineRuntime": "Seven exact project-coupled maintenance source templates plus exact runtime-setup provenance. Not installed commands; original runtime/planning paths must be adapted before reuse. No engine copies supplied.",
+    "audioRemux": "Two exact historical maintenance sources; neither executed. Initial 2 ms audio duration tolerance was too strict for the inspected candidate; preserve the below-one-AAC-packet rounding recovery documented by promote-reviewed-audio.mjs and README.md."
+  },
+  "files": [
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\.gitignore",
+      "bytes": 21,
+      "sha256": "e1af096276e7d770eb0cd5f7a2e209d6f7013ed98ed4803314f2ee7319fc81f9",
+      "kind": "local-junction-exclusions",
+      "ignoredPaths": ["/lib/", "/node_modules/"]
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\audio-remux\\.runtime-checks\\promote-reviewed-audio.mjs",
+      "bytes": 6285,
+      "sha256": "96c4edfcb0f4f8782632e30a9395c8d3990e6b7cfbab94d7b4c2adaeb0e6a1e5",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\.runtime-checks\\promote-reviewed-audio.mjs",
+      "sourceSha256": "96c4edfcb0f4f8782632e30a9395c8d3990e6b7cfbab94d7b4c2adaeb0e6a1e5",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\audio-remux\\.runtime-checks\\refine-final-sfx.mjs",
+      "bytes": 13806,
+      "sha256": "c8fd8b8e46a1e92e1154d36cbfa4abeabfafff9786ea40bedc0829af85cb6f40",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\.runtime-checks\\refine-final-sfx.mjs",
+      "sourceSha256": "c8fd8b8e46a1e92e1154d36cbfa4abeabfafff9786ea40bedc0829af85cb6f40",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\audio-remux\\README.md",
+      "bytes": 2143,
+      "sha256": "54946e2f4a92ca4bbafb9c68c9cea6f10845410d39e45f6028420cfd1b947445",
+      "kind": "new-documentation"
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\offline-runtime\\.runtime-checks\\audit-plan.mjs",
+      "bytes": 2653,
+      "sha256": "caaf0429c794f17da0aa484326c57d04e7196bc3524c660266e18bacca041872",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\.runtime-checks\\audit-plan.mjs",
+      "sourceSha256": "caaf0429c794f17da0aa484326c57d04e7196bc3524c660266e18bacca041872",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\offline-runtime\\.runtime-checks\\guard-harness.mjs",
+      "bytes": 6473,
+      "sha256": "96b53af9327fbd537df703f5240620e8505ad39cc50ca8e53fa793a47c038252",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\.runtime-checks\\guard-harness.mjs",
+      "sourceSha256": "96b53af9327fbd537df703f5240620e8505ad39cc50ca8e53fa793a47c038252",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\offline-runtime\\.runtime-checks\\sentinel-preload.mjs",
+      "bytes": 3223,
+      "sha256": "78262867508a557984ba1613499dcf1426ded81f032881580ec7b67105012bf7",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\.runtime-checks\\sentinel-preload.mjs",
+      "sourceSha256": "78262867508a557984ba1613499dcf1426ded81f032881580ec7b67105012bf7",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\offline-runtime\\.runtime-checks\\verify-runtime.mjs",
+      "bytes": 5584,
+      "sha256": "3d11de6cc0ea51bfea2e213fb611f4fc09addc98ded2c9da5ff50b685c395db1",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\.runtime-checks\\verify-runtime.mjs",
+      "sourceSha256": "3d11de6cc0ea51bfea2e213fb611f4fc09addc98ded2c9da5ff50b685c395db1",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\offline-runtime\\bootstrap-runtime.mjs",
+      "bytes": 6466,
+      "sha256": "1a28cb3292874119790c5f61de200a315d275f73ee46047a46cf628154393fc6",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\bootstrap-runtime.mjs",
+      "sourceSha256": "1a28cb3292874119790c5f61de200a315d275f73ee46047a46cf628154393fc6",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\offline-runtime\\planner-offline-guard.mjs",
+      "bytes": 12563,
+      "sha256": "d7923c604c8baa8ac741cf48f0c0af1cbffbd87b9d8cd96c2f66010c8fd4ee0a",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\planner-offline-guard.mjs",
+      "sourceSha256": "d7923c604c8baa8ac741cf48f0c0af1cbffbd87b9d8cd96c2f66010c8fd4ee0a",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\offline-runtime\\README.md",
+      "bytes": 2281,
+      "sha256": "fe4a43ebf446530ac9dc42b46e66235bbff9fd5a1990f1962defd61a9e6b3555",
+      "kind": "new-documentation"
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\offline-runtime\\run-planner-offline.mjs",
+      "bytes": 2886,
+      "sha256": "ded2be66e4ccda77d09dc82d1b4ea345e23913f21835561b3fc2719433198c8b",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\run-planner-offline.mjs",
+      "sourceSha256": "ded2be66e4ccda77d09dc82d1b4ea345e23913f21835561b3fc2719433198c8b",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\offline-runtime\\runtime-setup.json",
+      "bytes": 8207,
+      "sha256": "25db2df29b3f1c9ee75f0e336ac08f34b8e4b8b2edd5c6b282bec06ba37e979d",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\runtime-setup.json",
+      "sourceSha256": "25db2df29b3f1c9ee75f0e336ac08f34b8e4b8b2edd5c6b282bec06ba37e979d",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\.runtime-checks\\jax-contact.mjs",
+      "bytes": 14279,
+      "sha256": "58b7822f41e574d471820f9e78820ef8354ce03cd64ca1d7bfac4d47fb5bb17c",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\.runtime-checks\\jax-contact.mjs",
+      "sourceSha256": "58b7822f41e574d471820f9e78820ef8354ce03cd64ca1d7bfac4d47fb5bb17c",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\component-tests\\jax-contact.test.mjs",
+      "bytes": 39110,
+      "sha256": "8a61302640fef412eb1e3b2fee74234e73313cd5088cc362729d2c68a9a347cb",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\component-tests\\jax-contact.test.mjs",
+      "sourceSha256": "97703500656ff76b77f3ce27959f9fe00a50067347a5548ca5268fd21ba2c3b1",
+      "exactCopy": false,
+      "kind": "adapted-existing-test"
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\component-tests\\stone-stage.test.mjs",
+      "bytes": 55445,
+      "sha256": "38af3a34b3202933e07af174392299ef46d687e83f3096d2c6c7a30ae2fde5de",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\component-tests\\stone-stage.test.mjs",
+      "sourceSha256": "38af3a34b3202933e07af174392299ef46d687e83f3096d2c6c7a30ae2fde5de",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\custom\\cart-brake.js",
+      "bytes": 105,
+      "sha256": "6f2465ae441770a3d08bfaed88bba091dc113ffd25d92b000df2175af53e192b",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\custom\\cart-brake.js",
+      "sourceSha256": "6f2465ae441770a3d08bfaed88bba091dc113ffd25d92b000df2175af53e192b",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\custom\\cart-milo.js",
+      "bytes": 104,
+      "sha256": "b288e70fb366eca9e09abc874adbd93382bec9298dc983b7969ee2386e14caa0",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\custom\\cart-milo.js",
+      "sourceSha256": "b288e70fb366eca9e09abc874adbd93382bec9298dc983b7969ee2386e14caa0",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\custom\\cart-milo-face.js",
+      "bytes": 109,
+      "sha256": "410f93c9acf19d89cce79fc5fca07b044f771a8b750aedb3efb2dd0e6ec60d63",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\custom\\cart-milo-face.js",
+      "sourceSha256": "410f93c9acf19d89cce79fc5fca07b044f771a8b750aedb3efb2dd0e6ec60d63",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\custom\\delivery-cart.js",
+      "bytes": 310,
+      "sha256": "996daeef93a01c84c843760fedb6c2a5fca10c4da5307fd3ba9933595551295c",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\custom\\delivery-cart.js",
+      "sourceSha256": "996daeef93a01c84c843760fedb6c2a5fca10c4da5307fd3ba9933595551295c",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\custom\\memory-grade.js",
+      "bytes": 563,
+      "sha256": "0c76922442499f77c8888f64ce9b1364e7973714e67970fbbea1124b4b1f4ca5",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\custom\\memory-grade.js",
+      "sourceSha256": "0c76922442499f77c8888f64ce9b1364e7973714e67970fbbea1124b4b1f4ca5",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\custom\\shared\\stone-actor.js",
+      "bytes": 9768,
+      "sha256": "2191384377380182768cae697bf0b73d4004224ef501e559e899a8f5933e2121",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\custom\\shared\\stone-actor.js",
+      "sourceSha256": "2191384377380182768cae697bf0b73d4004224ef501e559e899a8f5933e2121",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\custom\\stage-brake.js",
+      "bytes": 102,
+      "sha256": "3b8a61394ea4237d06c377f5cc3b0596c8916ea5e3138a101fdadf7f4e60fbf6",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\custom\\stage-brake.js",
+      "sourceSha256": "3b8a61394ea4237d06c377f5cc3b0596c8916ea5e3138a101fdadf7f4e60fbf6",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\custom\\stage-founder.js",
+      "bytes": 104,
+      "sha256": "486ab0d9aac6207dbc946d8c7b74fee9f6ff94260b4b53788a6d8a69ff090ef6",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\custom\\stage-founder.js",
+      "sourceSha256": "486ab0d9aac6207dbc946d8c7b74fee9f6ff94260b4b53788a6d8a69ff090ef6",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\custom\\stage-founder-face.js",
+      "bytes": 109,
+      "sha256": "f7b40f9d2982f679b366b3d893045d2ccdb2edf86bf7fb07ee5e45daa1e272df",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\custom\\stage-founder-face.js",
+      "sourceSha256": "f7b40f9d2982f679b366b3d893045d2ccdb2edf86bf7fb07ee5e45daa1e272df",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\custom\\stage-hand.js",
+      "bytes": 101,
+      "sha256": "8612567ca081f4365d90978c552ba97d4ca5307368fa3bc802d27e066e689370",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\custom\\stage-hand.js",
+      "sourceSha256": "8612567ca081f4365d90978c552ba97d4ca5307368fa3bc802d27e066e689370",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\custom\\stage-milo.js",
+      "bytes": 101,
+      "sha256": "146d2e55c877eb9a025d308a86a755482383e2ef8e033427a8c30d0a096dcd23",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\custom\\stage-milo.js",
+      "sourceSha256": "146d2e55c877eb9a025d308a86a755482383e2ef8e033427a8c30d0a096dcd23",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\custom\\stage-milo-face.js",
+      "bytes": 106,
+      "sha256": "de6834123856157f267c251bea9098965119d2b91d5430a0418946fae8a09f0c",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\custom\\stage-milo-face.js",
+      "sourceSha256": "de6834123856157f267c251bea9098965119d2b91d5430a0418946fae8a09f0c",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\custom\\stage-push-bar.js",
+      "bytes": 96,
+      "sha256": "290a68e94a7f2ea33d4a67c0e5f5cf79a8be150162f1c7eaf82788e98216f5b1",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\custom\\stage-push-bar.js",
+      "sourceSha256": "290a68e94a7f2ea33d4a67c0e5f5cf79a8be150162f1c7eaf82788e98216f5b1",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\custom\\stage-shoe.js",
+      "bytes": 101,
+      "sha256": "9f6c4ed6d70e4ccc14c0e93f865def85b2a0b63bf755a1511fec858807d317a9",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\custom\\stage-shoe.js",
+      "sourceSha256": "9f6c4ed6d70e4ccc14c0e93f865def85b2a0b63bf755a1511fec858807d317a9",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\custom\\stage-sign.js",
+      "bytes": 101,
+      "sha256": "7bce82372819ac10181b66feb1ee9fe64dfa28a8701065eb500bcc15add41f9c",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\custom\\stage-sign.js",
+      "sourceSha256": "7bce82372819ac10181b66feb1ee9fe64dfa28a8701065eb500bcc15add41f9c",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\custom\\stone-stage.js",
+      "bytes": 40129,
+      "sha256": "587fc4b033c79ef1a13444950580f551d3badb1d5ed1bcb7e2438523b0dfe022",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\custom\\stone-stage.js",
+      "sourceSha256": "587fc4b033c79ef1a13444950580f551d3badb1d5ed1bcb7e2438523b0dfe022",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\fixtures\\cast.json",
+      "bytes": 91,
+      "sha256": "d659b086aa5cb3b710549762e72c80b684e5a4df54cd5f01ad150ef45110eacc",
+      "kind": "extracted-minimal-test-fixture"
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\fixtures\\contact-cues.json",
+      "bytes": 411,
+      "sha256": "df08fee0cb60c2e5fdf60a5d4e3abd491f6fb60cd11a8b5687ecffe478d1c8ce",
+      "kind": "extracted-minimal-test-fixture"
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\jax-contact-contract.json",
+      "bytes": 7430,
+      "sha256": "6cf8a36915af1d17a5d3e6f190c8f43da090d5cab13f33b794052df8bdccdfb4",
+      "sourcePath": "C:\\Users\\HP\\Documents\\roblox skills\\story-work\\2026-12-06-town-short\\jax-contact-contract.json",
+      "sourceSha256": "6cf8a36915af1d17a5d3e6f190c8f43da090d5cab13f33b794052df8bdccdfb4",
+      "exactCopy": true
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\package.json",
+      "bytes": 81,
+      "sha256": "c7650f653227b3f3956848b6f657a4c34837671d5965aaabe3fd2b62d4ac042f",
+      "kind": "minimal-private-es-module-metadata"
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\README.md",
+      "bytes": 4176,
+      "sha256": "93198ee2e5609deabda69295a6b23273eaa9f85e6cdd7c515da88d431ea816d3",
+      "kind": "new-documentation"
+    },
+    {
+      "path": "C:\\Users\\HP\\Documents\\roblox skills\\roblox-shorts\\reusable\\town-stone\\test-results.json",
+      "bytes": 1569,
+      "sha256": "0ccc71b353a518c3bd85fff94a1d90f8451ed0384bab90ba167e74a4ca495fae",
+      "kind": "existing-suite-test-receipt"
+    }
+  ]
+}
